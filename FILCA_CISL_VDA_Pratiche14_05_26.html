@@ -1,0 +1,2642 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)file:///C:/Users/Febo/Downloads/FILCA_CISL_VDA___Pratiche_al_29_04_2026.html -->
+<html lang="it"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FILCA CISL VDA — Pratiche</title>
+<style>
+:root {
+  --red:#C0272D;--dred:#8B0000;--grn:#1A5C38;--lgrn:#E8F5E9;
+  --org:#E65100;--lorg:#FFF3E0;--lred:#FFEBEE;
+  --wht:#fff;--off:#f8f9fa;--gry:#f1f3f4;--mid:#dee2e6;--drk:#343a40;
+  --gold:#C8860A;--lgold:#FFF8E1;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#eceff1;color:var(--drk)}
+
+/* HEADER */
+.header{background:linear-gradient(135deg,var(--red),var(--dred));color:#fff;
+  padding:14px 24px;display:flex;align-items:center;gap:14px;
+  box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.logo{width:52px;height:52px;background:rgba(255,255,255,.15);border-radius:10px;
+  display:flex;align-items:center;justify-content:center;font-size:26px}
+.header h1{font-size:1.2rem;font-weight:700}
+.header p{font-size:.78rem;opacity:.85;margin-top:2px}
+
+/* TABS */
+.tabs{display:flex;background:var(--grn);border-bottom:3px solid var(--dred)}
+.tab{padding:10px 22px;cursor:pointer;color:rgba(255,255,255,.7);font-size:.85rem;
+  font-weight:600;border-bottom:3px solid transparent;margin-bottom:-3px;transition:.2s}
+.tab.active{color:#fff;border-bottom-color:#fff}
+.tab:hover{color:#fff;background:rgba(255,255,255,.1)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* FILTRI */
+.filters-wrap{background:var(--grn);padding:12px 24px;display:flex;flex-wrap:wrap;
+  gap:12px;align-items:flex-end;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.fg{display:flex;flex-direction:column;gap:4px}
+.fg label{font-size:.7rem;font-weight:700;color:rgba(255,255,255,.85);
+  text-transform:uppercase;letter-spacing:.4px}
+.fg input,.fg select{border:none;border-radius:6px;padding:7px 10px;
+  font-size:.85rem;min-width:150px;background:#fff;color:var(--drk);
+  outline:none;transition:box-shadow .2s}
+.fg input:focus,.fg select:focus{box-shadow:0 0 0 3px rgba(255,215,0,.5)}
+.btn{border-radius:6px;padding:7px 16px;font-size:.85rem;font-weight:600;
+  cursor:pointer;border:none;transition:.2s;align-self:flex-end}
+.btn-reset{background:rgba(255,255,255,.18);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-reset:hover{background:rgba(255,255,255,.3)}
+.btn-primary{background:var(--dred);color:#fff}
+.btn-primary:hover{background:var(--red)}
+.btn-success{background:var(--grn);color:#fff}
+.btn-success:hover{background:#145230}
+
+/* STATS BAR */
+.stats-bar{display:flex;flex-wrap:wrap;gap:8px;padding:10px 24px;
+  background:var(--off);border-bottom:1px solid var(--mid)}
+.pill{display:flex;align-items:center;gap:5px;background:#fff;border-radius:20px;
+  padding:4px 12px;font-size:.78rem;font-weight:600;
+  box-shadow:0 1px 4px rgba(0,0,0,.1);border:1.5px solid var(--mid)}
+.dot{width:9px;height:9px;border-radius:50%}
+.d-all{background:var(--red)}.d-app{background:var(--grn)}
+.d-sos{background:var(--org)}.d-rif{background:var(--dred)}
+.d-nuova{background:#1565C0}.d-var{background:#6A1B9A}
+.d-gold{background:var(--gold)}.d-car{background:#0D47A1}.d-att{background:#7B1FA2}
+
+/* TABLE */
+.tw{padding:14px 24px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.82rem;background:#fff;
+  border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+thead th{background:var(--dred);color:#fff;padding:9px 11px;text-align:left;
+  font-size:.76rem;font-weight:700;letter-spacing:.3px;position:sticky;top:0;
+  z-index:2;white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{background:var(--red)}
+tbody tr{transition:background .15s}
+tbody tr:nth-child(even){background:var(--gry)}
+tbody tr:hover{background:#e3f2fd;cursor:pointer}
+tbody td{padding:6px 11px;border-bottom:1px solid var(--mid);vertical-align:middle}
+.badge{display:inline-block;padding:2px 9px;border-radius:12px;
+  font-size:.73rem;font-weight:700;white-space:nowrap}
+.b-app{background:var(--lgrn);color:var(--grn)}
+.b-sos{background:var(--lorg);color:var(--org)}
+.b-rif{background:var(--lred);color:var(--dred)}
+.b-car{background:#E3F2FD;color:#0D47A1}
+.b-att{background:#F3E5F5;color:#6A1B9A}
+.b-nuova{background:#E3F2FD;color:#1565C0}
+.b-var{background:#F3E5F5;color:#6A1B9A}
+.td-op{background:var(--lgold)!important;color:var(--gold);font-style:italic;font-size:.78rem}
+
+/* FORM INSERIMENTO */
+.form-wrap{padding:20px 24px}
+.form-card{background:#fff;border-radius:10px;overflow:hidden;
+  box-shadow:0 2px 10px rgba(0,0,0,.12);max-width:900px}
+.form-title{background:linear-gradient(135deg,var(--gold),#a06a00);
+  color:#fff;padding:14px 20px;font-size:1rem;font-weight:700}
+.form-body{padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:5px}
+.form-group.full{grid-column:1/-1}
+.form-group label{font-size:.72rem;font-weight:700;color:#555;
+  text-transform:uppercase;letter-spacing:.4px}
+.form-group label .req{color:var(--red);margin-left:2px}
+.form-group input,.form-group select{border:2px solid var(--mid);border-radius:7px;
+  padding:8px 12px;font-size:.88rem;color:var(--drk);transition:.2s;outline:none;
+  background:#FFF3E0}
+.form-group input:focus,.form-group select:focus{border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(200,134,10,.2)}
+.form-group input.op-field{background:var(--lgold);border-color:var(--gold)}
+.form-actions{display:flex;gap:10px;padding:14px 20px;border-top:1px solid var(--mid);background:var(--off)}
+.msg{padding:10px 16px;border-radius:7px;font-size:.85rem;font-weight:600;margin:0 20px 14px;display:none}
+.msg.success{background:#E8F5E9;color:var(--grn);border:1.5px solid var(--grn)}
+.msg.error{background:var(--lred);color:var(--dred);border:1.5px solid var(--dred)}
+
+/* OVERLAY DETTAGLIO */
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);
+  z-index:999;align-items:center;justify-content:center}
+.overlay.active{display:flex}
+.card{background:#fff;border-radius:12px;max-width:640px;width:95%;
+  box-shadow:0 8px 32px rgba(0,0,0,.35);overflow:hidden;animation:up .2s ease}
+@keyframes up{from{transform:translateY(30px);opacity:0}to{transform:translateY(0);opacity:1}}
+.card-hdr{background:linear-gradient(135deg,var(--red),var(--dred));color:#fff;
+  padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.card-hdr h2{font-size:1rem;font-weight:700}
+.close-btn{background:none;border:none;color:#fff;font-size:1.4rem;cursor:pointer}
+.card-body{padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{display:flex;flex-direction:column;gap:3px}
+.field.full{grid-column:1/-1}
+.field label{font-size:.68rem;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:.4px}
+.field span{font-size:.88rem;background:var(--gry);padding:5px 9px;border-radius:5px}
+.field .op-val{background:var(--lgold);color:var(--gold);font-weight:600}
+
+/* PAGER */
+.pager{display:flex;justify-content:center;align-items:center;gap:7px;
+  padding:10px 24px 4px;flex-wrap:wrap}
+.pager button{border:1.5px solid var(--mid);background:#fff;border-radius:6px;
+  padding:4px 11px;font-size:.78rem;cursor:pointer;transition:.15s}
+.pager button:hover,.pager button.active{background:var(--red);color:#fff;border-color:var(--red)}
+.pager button:disabled{opacity:.4;cursor:default}
+.pager-info{font-size:.78rem;color:#888}
+.no-res{text-align:center;padding:36px;color:#aaa;font-size:.95rem}
+.footer{text-align:center;padding:10px;font-size:.73rem;color:#aaa}
+
+/* ALLEGATI */
+.file-drop{border:2px dashed var(--mid);border-radius:8px;padding:14px;text-align:center;
+  cursor:pointer;transition:.2s;background:#fafafa;color:#888;font-size:.82rem;position:relative}
+.file-drop:hover,.file-drop.drag-over{border-color:var(--gold);background:var(--lgold);color:var(--gold)}
+.file-drop input[type=file]{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.attach-list{display:flex;flex-direction:column;gap:5px;margin-top:6px}
+.attach-item{display:flex;align-items:center;gap:7px;background:#f5f5f5;border-radius:6px;
+  padding:5px 9px;font-size:.78rem;border:1px solid var(--mid)}
+.attach-item .a-icon{font-size:1rem;flex-shrink:0}
+.attach-item .a-name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;color:var(--drk)}
+.attach-item .a-size{color:#aaa;font-size:.7rem;flex-shrink:0}
+.attach-item .a-del{background:none;border:none;cursor:pointer;color:var(--dred);font-size:1rem;flex-shrink:0;line-height:1}
+.attach-item .a-dl{background:none;border:none;cursor:pointer;color:var(--grn);font-size:.75rem;font-weight:700;flex-shrink:0;text-decoration:underline}
+.attach-badge{display:inline-flex;align-items:center;gap:3px;background:#E3F2FD;color:#1565C0;
+  border-radius:10px;padding:1px 7px;font-size:.7rem;font-weight:700;white-space:nowrap}
+
+/* ═══════════════════════════════════════════════════════
+   STAMPA / PDF
+═══════════════════════════════════════════════════════ */
+.print-btn{
+  background:#fff;color:#C0272D;border:2px solid #C0272D;
+  border-radius:6px;padding:7px 16px;font-size:.85rem;font-weight:700;
+  cursor:pointer;margin-left:auto;margin-right:8px;align-self:center;
+  display:flex;align-items:center;gap:6px;transition:.2s;white-space:nowrap;
+}
+.print-btn:hover{background:#C0272D;color:#fff;}
+
+/* ── Print overlay ─────────────────────────────────── */
+#print-area{display:none}
+
+@media print {
+  /* hide everything except the print area */
+  body > *:not(#print-area){display:none!important}
+  #print-area{
+    display:block!important;
+    font-family:'Segoe UI',Arial,sans-serif;
+    font-size:9pt;
+    color:#000;
+    background:#fff;
+  }
+  .print-header{
+    display:flex;align-items:center;gap:12px;
+    border-bottom:3px solid #C0272D;
+    padding-bottom:8px;margin-bottom:10px;
+  }
+  .print-logo{
+    width:44px;height:44px;background:#C0272D;border-radius:8px;
+    display:flex;align-items:center;justify-content:center;
+    color:#fff;font-size:22px;flex-shrink:0;
+  }
+  .print-title{font-size:13pt;font-weight:700;color:#C0272D;}
+  .print-sub{font-size:8pt;color:#555;margin-top:2px;}
+  .print-meta{margin-left:auto;text-align:right;font-size:7.5pt;color:#777;}
+
+  /* summary badges */
+  .print-summary{
+    display:flex;gap:10px;flex-wrap:wrap;
+    margin-bottom:8px;padding:6px 0;border-bottom:1px solid #dee2e6;
+  }
+  .ps-pill{
+    padding:2px 10px;border-radius:12px;font-size:7.5pt;font-weight:700;
+    border:1px solid #ccc;
+  }
+  .ps-all{background:#ffeef0;color:#C0272D;border-color:#C0272D;}
+  .ps-app{background:#e8f5e9;color:#1A5C38;border-color:#1A5C38;}
+  .ps-sos{background:#fff3e0;color:#E65100;border-color:#E65100;}
+  .ps-rif{background:#fbe9e7;color:#8B0000;border-color:#8B0000;}
+  .ps-nd {background:#e3f2fd;color:#1565C0;border-color:#1565C0;}
+  .ps-var{background:#f3e5f5;color:#6A1B9A;border-color:#6A1B9A;}
+
+  /* filter info */
+  .print-filter-info{
+    font-size:7.5pt;color:#555;margin-bottom:6px;
+    font-style:italic;
+  }
+
+  /* table */
+  .print-table{
+    width:100%;border-collapse:collapse;
+    font-size:7.5pt;
+  }
+  .print-table thead th{
+    background:#C0272D;color:#fff;
+    padding:4px 6px;text-align:left;
+    font-size:7pt;font-weight:700;letter-spacing:.3px;
+    border:1px solid #a01f24;
+  }
+  .print-table tbody tr:nth-child(even){background:#f9f9f9;}
+  .print-table tbody td{
+    padding:3px 6px;
+    border:1px solid #dee2e6;
+    vertical-align:middle;
+  }
+  .pt-badge{
+    display:inline-block;padding:1px 6px;
+    border-radius:8px;font-size:6.5pt;font-weight:700;white-space:nowrap;
+  }
+  .pt-app{background:#e8f5e9;color:#1A5C38;}
+  .pt-sos{background:#fff3e0;color:#E65100;}
+  .pt-rif{background:#fbe9e7;color:#8B0000;}
+  .pt-nd {background:#e3f2fd;color:#1565C0;}
+  .pt-var{background:#f3e5f5;color:#6A1B9A;}
+
+  .print-footer{
+    margin-top:10px;text-align:center;
+    font-size:7pt;color:#999;border-top:1px solid #dee2e6;padding-top:6px;
+  }
+
+  @page{
+    size:A4 landscape;
+    margin:12mm 10mm 12mm 10mm;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">🏗</div>
+  <div>
+    <h1>FILCA CISL VALLE D'AOSTA — Gestione Pratiche</h1>
+    <p id="hdr-subtitle">Database live • Ultimo salvataggio: 29/04/2026 17:42 • 108 record</p>
+  </div>
+</div>
+
+<div class="tabs" style="align-items:center">
+  <div class="tab active" onclick="switchTab(&#39;search&#39;)">🔍 Ricerca e Filtri</div>
+  <div class="tab" onclick="switchTab(&#39;insert&#39;)">➕ Inserimento Nuovo</div>
+  <div class="tab" onclick="switchTab(&#39;import&#39;)">📥 Importa Nominativi</div>
+  <div class="tab" onclick="switchTab(&#39;stats&#39;)">📊 Statistiche</div>
+  <div class="tab" onclick="switchTab(&#39;manage&#39;)">⚙️ Gestione Database</div>
+  <button class="print-btn" onclick="openPrintView()" title="Stampa o salva come PDF la lista attuale">🖨️ Stampa / PDF</button>
+</div>
+
+<!-- TAB: RICERCA -->
+<div id="tab-search" class="tab-panel active">
+  <div class="filters-wrap">
+    <div class="fg"><label>🔍 Cognome / Nome</label>
+      <input type="text" id="f-nome" placeholder="Es. Rossi..." oninput="applyFilters()"></div>
+    <div class="fg"><label>📋 Tipologia</label>
+      <select id="f-tipo" onchange="applyFilters()">
+        <option value="">— Tutte —</option><option>Nuova Delega</option><option>Variazione</option>
+      </select></div>
+    <div class="fg"><label>✅ Stato</label>
+      <select id="f-stato" onchange="applyFilters()">
+        <option value="">— Tutti —</option><option>Approvata</option><option>Sospesa</option><option>Rifiutata</option><option>Da Caricare</option><option>In Attesa</option>
+      </select></div>
+    <div class="fg"><label>📅 Data adesione (da)</label>
+      <input type="text" id="f-da" placeholder="GG-MM-AAAA" oninput="applyFilters()"></div>
+    <div class="fg"><label>📅 Data adesione (a)</label>
+      <input type="text" id="f-a" placeholder="GG-MM-AAAA" oninput="applyFilters()"></div>
+    <div class="fg"><label>🔑 Cod. Fiscale</label>
+      <input type="text" id="f-cf" placeholder="Codice fiscale..." oninput="applyFilters()"></div>
+    <div class="fg"><label>👤 Operatore</label>
+      <select id="f-op" onchange="applyFilters()" style="border:none;border-radius:6px;padding:7px 10px;font-size:.85rem;min-width:150px;background:#fff;color:var(--drk);outline:none">
+        <option value="">— Tutti —</option>
+        <option value="__nessuno__">— Nessun operatore —</option>
+        <option>LOTTA</option>
+        <option>DE GATTIS</option>
+        <option>TRAMONTI</option>
+        <option>SHURBI</option>
+      </select></div>
+    <button class="btn btn-reset" onclick="resetFilters()">↺ Reset</button>
+  </div>
+  <div class="stats-bar" id="stats-bar">
+    <div class="pill"><div class="dot d-all"></div>Totale: <strong>108</strong></div>
+    <div class="pill"><div class="dot d-app"></div>Approvate: <strong>72</strong></div>
+    <div class="pill"><div class="dot d-sos"></div>Sospese: <strong>21</strong></div>
+    <div class="pill"><div class="dot d-rif"></div>Rifiutate: <strong>15</strong></div>
+    <div class="pill"><div class="dot d-car"></div>Da Caricare: <strong>0</strong></div>
+    <div class="pill"><div class="dot d-att"></div>In Attesa: <strong>0</strong></div>
+    <div class="pill"><div class="dot d-nuova"></div>Nuove Deleghe: <strong>56</strong></div>
+    <div class="pill"><div class="dot d-var"></div>Variazioni: <strong>52</strong></div>
+    <div class="pill"><div class="dot d-gold"></div>Con Operatore: <strong>0</strong></div></div>
+  <div class="tw">
+    <table>
+      <thead><tr>
+        <th onclick="sortT(0)">Cognome ⇅</th>
+        <th onclick="sortT(1)">Nome ⇅</th>
+        <th onclick="sortT(2)">Cod. Fiscale ⇅</th>
+        <th onclick="sortT(3)">Data Nascita ⇅</th>
+        <th>Indirizzo</th>
+        <th onclick="sortT(5)">Data Ades. ⇅</th>
+        <th>Data Pres. Delega</th>
+        <th onclick="sortT(6)">Tipologia ⇅</th>
+        <th onclick="sortT(7)">Stato ⇅</th>
+        <th onclick="sortT(8)">Operatore ⇅</th>
+        <th style="width:70px;text-align:center">Allegati</th>
+        <th style="width:70px;text-align:center">Azioni</th>
+      </tr></thead>
+      <tbody id="tbody">
+    <tr>
+      <td onclick="openCard(0)" style="cursor:pointer"><strong>BANI</strong></td>
+      <td onclick="openCard(0)" style="cursor:pointer">ABDELLATTIF</td>
+      <td style="font-family:monospace;font-size:.76rem">BNABLL05H24A326K</td>
+      <td>24-06-2005</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA PIERINO CHANOUX 102 AO">VIA PIERINO CHANOUX 102 AO</td>
+      <td>19-03-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(0)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(0)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(1)" style="cursor:pointer"><strong>BEN KHALED</strong></td>
+      <td onclick="openCard(1)" style="cursor:pointer">ABDERRAHIM</td>
+      <td style="font-family:monospace;font-size:.76rem">—</td>
+      <td>24-05-1993</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA VECCHIA BS">VIA VECCHIA BS</td>
+      <td>23-03-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-sos">Sospesa</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(1)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(1)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(2)" style="cursor:pointer"><strong>RIOUCHE</strong></td>
+      <td onclick="openCard(2)" style="cursor:pointer">ABDERRAHMANE</td>
+      <td style="font-family:monospace;font-size:.76rem">RCHBRR58A01Z3P0T</td>
+      <td>01-01-1958</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="LOCALITA&#39; CHEZ CROISET, 4 AO">LOCALITA' CHEZ CROISET, 4 AO</td>
+      <td>22-10-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(2)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(2)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(3)" style="cursor:pointer"><strong>SAMBARE</strong></td>
+      <td onclick="openCard(3)" style="cursor:pointer">ABDOUL HAPHIZOU</td>
+      <td style="font-family:monospace;font-size:.76rem">SMBBLH04P28Z354H</td>
+      <td>28-09-2004</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA SAN ROCCO 7 TO">VIA SAN ROCCO 7 TO</td>
+      <td>03-03-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(3)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(3)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(4)" style="cursor:pointer"><strong>EL AMRANI</strong></td>
+      <td onclick="openCard(4)" style="cursor:pointer">ABDOULLAH</td>
+      <td style="font-family:monospace;font-size:.76rem">LMRBLL99R25Z330Z</td>
+      <td>25-10-1999</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA HUGONIN AO">VIA HUGONIN AO</td>
+      <td>31-03-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(4)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(4)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(5)" style="cursor:pointer"><strong>ELAZYZY</strong></td>
+      <td onclick="openCard(5)" style="cursor:pointer">AHMED</td>
+      <td style="font-family:monospace;font-size:.76rem">LZYHMD95A01Z330O</td>
+      <td>01-01-1995</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="FRAZIONE REMA, 16 AO">FRAZIONE REMA, 16 AO</td>
+      <td>24-02-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-rif">Rifiutata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(5)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(5)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(6)" style="cursor:pointer"><strong>ELAZYZY</strong></td>
+      <td onclick="openCard(6)" style="cursor:pointer">AHMED</td>
+      <td style="font-family:monospace;font-size:.76rem">LZYHMD95A01Z330O</td>
+      <td>01-01-1995</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="FRAZIONE REMA, 16 AO">FRAZIONE REMA, 16 AO</td>
+      <td>24-02-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(6)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(6)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(7)" style="cursor:pointer"><strong>KODRALIU</strong></td>
+      <td onclick="openCard(7)" style="cursor:pointer">ALBION</td>
+      <td style="font-family:monospace;font-size:.76rem">KDRLBN00B20Z160V</td>
+      <td>20-02-2000</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="CORSO SAINT MARTIN DE CORLEANS 181 AO">CORSO SAINT MARTIN DE CORLEANS 181 AO</td>
+      <td>10-02-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(7)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(7)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(8)" style="cursor:pointer"><strong>ROSSETTI</strong></td>
+      <td onclick="openCard(8)" style="cursor:pointer">ALESSANDRO</td>
+      <td style="font-family:monospace;font-size:.76rem">RSSLSN63E22H037G</td>
+      <td>22-05-1963</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="LOCALITA&#39; VEYNES 1/A AO">LOCALITA' VEYNES 1/A AO</td>
+      <td>19-03-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(8)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(8)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(9)" style="cursor:pointer"><strong>LUCCHETTI</strong></td>
+      <td onclick="openCard(9)" style="cursor:pointer">ANDREA</td>
+      <td style="font-family:monospace;font-size:.76rem">LCCNDR02L26A326S</td>
+      <td>26-07-2002</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA MONTMAYEUR 37 AO">VIA MONTMAYEUR 37 AO</td>
+      <td>09-12-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(9)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(9)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(10)" style="cursor:pointer"><strong>GAGLIANO</strong></td>
+      <td onclick="openCard(10)" style="cursor:pointer">ANDREA</td>
+      <td style="font-family:monospace;font-size:.76rem">GGLNDR73E23A326U</td>
+      <td>23-05-1973</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA PLAN DES RIVES 7 AO">VIA PLAN DES RIVES 7 AO</td>
+      <td>09-03-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(10)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(10)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(11)" style="cursor:pointer"><strong>CACCIATORE</strong></td>
+      <td onclick="openCard(11)" style="cursor:pointer">ANGELO</td>
+      <td style="font-family:monospace;font-size:.76rem">CCCNGL67S12H889Q</td>
+      <td>12-11-1967</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="FRAZIONE PLAN FELINAZ 201 AO">FRAZIONE PLAN FELINAZ 201 AO</td>
+      <td>07-12-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(11)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(11)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(12)" style="cursor:pointer"><strong>POLIMENI</strong></td>
+      <td onclick="openCard(12)" style="cursor:pointer">ANGELO</td>
+      <td style="font-family:monospace;font-size:.76rem">PLMNGL74C24A326C</td>
+      <td>24-03-1974</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA EPILAZ AO">VIA EPILAZ AO</td>
+      <td>19-03-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-rif">Rifiutata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(12)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(12)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(13)" style="cursor:pointer"><strong>SEMINARA</strong></td>
+      <td onclick="openCard(13)" style="cursor:pointer">ANGELO</td>
+      <td style="font-family:monospace;font-size:.76rem">SMNNGL92T20A326R</td>
+      <td>20-12-1992</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA MONTE EMILIUS 37/B AO">VIA MONTE EMILIUS 37/B AO</td>
+      <td>23-02-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(13)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(13)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(14)" style="cursor:pointer"><strong>PANDOLFINO</strong></td>
+      <td onclick="openCard(14)" style="cursor:pointer">ANTONINO</td>
+      <td style="font-family:monospace;font-size:.76rem">PNDNNN64H27F158X</td>
+      <td>27-06-1964</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA MONTMAYEUR 15 AO">VIA MONTMAYEUR 15 AO</td>
+      <td>23-02-2026</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(14)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(14)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(15)" style="cursor:pointer"><strong>SORRENTI</strong></td>
+      <td onclick="openCard(15)" style="cursor:pointer">ANTONIO</td>
+      <td style="font-family:monospace;font-size:.76rem">SRRNTN64A02H889B</td>
+      <td>02-01-1964</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA LUNGO DORA 17 AO">VIA LUNGO DORA 17 AO</td>
+      <td>21-10-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(15)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(15)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(16)" style="cursor:pointer"><strong>RAHMAN</strong></td>
+      <td onclick="openCard(16)" style="cursor:pointer">ASHIKUR</td>
+      <td style="font-family:monospace;font-size:.76rem">RHMSKR04M01Z249S</td>
+      <td>01-08-2004</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="">—</td>
+      <td>04-02-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-rif">Rifiutata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(16)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(16)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(17)" style="cursor:pointer"><strong>RAHMAN</strong></td>
+      <td onclick="openCard(17)" style="cursor:pointer">ASHIKUR</td>
+      <td style="font-family:monospace;font-size:.76rem">RHMSKR04M01Z249S</td>
+      <td>01-08-2004</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="">—</td>
+      <td>04-02-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-sos">Sospesa</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(17)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(17)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(18)" style="cursor:pointer"><strong>LEMYSSER</strong></td>
+      <td onclick="openCard(18)" style="cursor:pointer">AZEDDINE</td>
+      <td style="font-family:monospace;font-size:.76rem">LMYZDN97H12Z330Q</td>
+      <td>12-06-1997</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA DANTE ALIGHIERI LC">VIA DANTE ALIGHIERI LC</td>
+      <td>23-03-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-rif">Rifiutata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(18)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(18)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(19)" style="cursor:pointer"><strong>SALAH</strong></td>
+      <td onclick="openCard(19)" style="cursor:pointer">BILAL</td>
+      <td style="font-family:monospace;font-size:.76rem">SLHBLL99D01Z336N</td>
+      <td>01-04-1999</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA BRENTA MI">VIA BRENTA MI</td>
+      <td>27-10-2025</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-sos">Sospesa</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(19)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(19)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(20)" style="cursor:pointer"><strong>LAAYOUNI</strong></td>
+      <td onclick="openCard(20)" style="cursor:pointer">BOUCHTA</td>
+      <td style="font-family:monospace;font-size:.76rem">LYNBHT79A26Z330J</td>
+      <td>26-01-1979</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="FRAZIONE LA GRENADE 54 AO">FRAZIONE LA GRENADE 54 AO</td>
+      <td>12-01-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(20)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(20)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(21)" style="cursor:pointer"><strong>EL JAAFARY</strong></td>
+      <td onclick="openCard(21)" style="cursor:pointer">BOUZAYANE</td>
+      <td style="font-family:monospace;font-size:.76rem">LJFBYN95D01Z330D</td>
+      <td>01-04-1995</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA VECTION 6 AO">VIA VECTION 6 AO</td>
+      <td>21-10-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(21)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(21)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(22)" style="cursor:pointer"><strong>GJYLI</strong></td>
+      <td onclick="openCard(22)" style="cursor:pointer">BRENDI</td>
+      <td style="font-family:monospace;font-size:.76rem">GJYBND01T12A182D</td>
+      <td>12-12-2001</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA TROMEN 34 AO">VIA TROMEN 34 AO</td>
+      <td>03-03-2026</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(22)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(22)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(23)" style="cursor:pointer"><strong>ARELOBHOR</strong></td>
+      <td onclick="openCard(23)" style="cursor:pointer">CHRISTOPER</td>
+      <td style="font-family:monospace;font-size:.76rem">—</td>
+      <td>24-12-1988</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="VIA PRISCIALA NO">VIA PRISCIALA NO</td>
+      <td>28-10-2025</td>
+      <td><span class="badge b-nuova">Nuova Delega</span></td>
+      <td><span class="badge b-sos">Sospesa</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(23)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(23)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>
+    <tr>
+      <td onclick="openCard(24)" style="cursor:pointer"><strong>LUCACI</strong></td>
+      <td onclick="openCard(24)" style="cursor:pointer">CIPRIAN IONUT</td>
+      <td style="font-family:monospace;font-size:.76rem">LCCCRN88T27Z129M</td>
+      <td>27-12-1988</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="LOCALITA&#39; FABBRICA 121 AO">LOCALITA' FABBRICA 121 AO</td>
+      <td>21-10-2025</td>
+      <td><span class="badge b-var">Variazione</span></td>
+      <td><span class="badge b-app">Approvata</span></td>
+      <td class="td-op">—</td>
+      <td style="text-align:center">
+        <span style="color:#ccc;font-size:.75rem">—</span>
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(24)" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(24)" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr></tbody>
+    </table>
+    <div class="no-res" id="no-res" style="display:none">Nessun risultato trovato.</div>
+  </div>
+  <div class="pager" id="pager"><span class="pager-info">108 record — Pag. 1/5</span><button onclick="goPage(1)" disabled="">«</button><button onclick="goPage(0)" disabled="">‹</button><button class="active" onclick="goPage(1)">1</button><button class="" onclick="goPage(2)">2</button><button class="" onclick="goPage(3)">3</button><button onclick="goPage(2)">›</button><button onclick="goPage(5)">»</button></div>
+</div>
+
+<!-- TAB: INSERIMENTO -->
+<div id="tab-insert" class="tab-panel">
+  <div class="form-wrap">
+    <div class="form-card">
+      <div class="form-title">➕  INSERIMENTO NUOVO NOMINATIVO</div>
+      <div class="form-body">
+        <div class="form-group">
+          <label>Nome <span class="req">*</span></label>
+          <input type="text" id="i-nome" placeholder="Nome...">
+        </div>
+        <div class="form-group">
+          <label>Cognome <span class="req">*</span></label>
+          <input type="text" id="i-cognome" placeholder="Cognome...">
+        </div>
+        <div class="form-group">
+          <label>Data di nascita <span class="req">*</span></label>
+          <input type="text" id="i-nascita" placeholder="GG-MM-AAAA">
+        </div>
+        <div class="form-group">
+          <label>Comune di nascita</label>
+          <input type="text" id="i-comune" placeholder="Comune...">
+        </div>
+        <div class="form-group">
+          <label>Codice fiscale</label>
+          <input type="text" id="i-cf" placeholder="Codice fiscale..." style="text-transform:uppercase">
+        </div>
+        <div class="form-group">
+          <label>Data di adesione <span class="req">*</span></label>
+          <input type="text" id="i-adesione" placeholder="GG-MM-AAAA">
+        </div>
+        <div class="form-group full">
+          <label>Indirizzo completo</label>
+          <input type="text" id="i-indirizzo" placeholder="Via, numero civico, città...">
+        </div>
+        <div class="form-group">
+          <label>Data presentazione</label>
+          <input type="text" id="i-presentazione" placeholder="GG-MM-AAAA HH:MM:SS">
+        </div>
+        <div class="form-group">
+          <label>Tipologia pratica <span class="req">*</span></label>
+          <select id="i-tipo">
+            <option value="">— Selezionare —</option>
+            <option>Nuova Delega</option><option>Variazione</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Stato pratica <span class="req">*</span></label>
+          <select id="i-stato">
+            <option value="">— Selezionare —</option>
+            <option>Approvata</option><option>Sospesa</option><option>Rifiutata</option><option>Da Caricare</option><option>In Attesa</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>👤 Operatore</label>
+          <select id="i-operatore" class="op-field" style="border:2px solid var(--gold);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:var(--lgold)">
+            <option value="">— Seleziona operatore —</option>
+            <option value="Nessun operatore">— Nessun operatore —</option>
+            <option>LOTTA</option>
+            <option>DE GATTIS</option>
+            <option>TRAMONTI</option>
+            <option>SHURBI</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label>📎 Allegati (PDF, immagini, documenti)</label>
+          <div class="file-drop" id="i-file-drop" ondragover="fileDragOver(event,&#39;i-file-drop&#39;)" ondragleave="fileDragLeave(&#39;i-file-drop&#39;)" ondrop="fileDrop(event,&#39;insert&#39;)">
+            <input type="file" id="i-allegati" multiple="" accept="*/*" onchange="fileSelected(event,&#39;insert&#39;)">
+            📎 Trascina qui i file oppure clicca per selezionarli<br>
+            <span style="font-size:.75rem;color:#aaa">Sono supportati più file contemporaneamente</span>
+          </div>
+          <div class="attach-list" id="i-attach-list"></div>
+        </div>
+      </div>
+      <div class="msg" id="form-msg"></div>
+      <div class="form-actions">
+        <button class="btn btn-success" onclick="insertRecord()">➕ Aggiungi al database</button>
+        <button class="btn btn-reset" style="background:#eee;color:#555;border:1.5px solid #ccc" onclick="clearForm()">✕ Azzera campi</button>
+      </div>
+    </div>
+    <div style="margin-top:16px;padding:12px 16px;background:#E8F5E9;border-radius:8px;
+      border-left:4px solid var(--grn);font-size:.82rem;color:#555;max-width:900px">
+      ✅ <strong>Salvataggio automatico attivo:</strong> I record inseriti vengono salvati automaticamente nel browser.
+      Saranno disponibili al prossimo accesso senza dover esportare nulla.
+      <br><br>
+      <button class="btn btn-success" onclick="exportCSV()" style="margin-top:8px;font-size:.8rem">
+        💾 Esporta dati come CSV
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- TAB: IMPORTA NOMINATIVI -->
+<div id="tab-import" class="tab-panel">
+  <div style="padding:14px 24px 10px;background:var(--off);border-bottom:1px solid var(--mid);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span style="font-weight:700;color:var(--drk);font-size:.98rem">&#x1F4E5; Importazione Nominativi da File Excel / CSV</span>
+    <button class="btn" style="background:#1565C0;color:#fff;font-size:.78rem" onclick="downloadTemplate()">&#x1F4C4; Scarica modello CSV</button>
+  </div>
+  <div style="padding:18px 24px;max-width:980px">
+    <!-- ISTRUZIONI -->
+    <div style="background:#E3F2FD;border:1.5px solid #1565C0;border-radius:10px;padding:16px 18px;margin-bottom:18px">
+      <div style="font-weight:700;color:#0D47A1;font-size:.9rem;margin-bottom:8px">&#x1F4CC; Come funziona l&apos;importazione</div>
+      <div style="font-size:.82rem;color:#1a237e;display:grid;grid-template-columns:1fr 1fr;gap:8px">
+        <div>&#x2705; Accetta file <strong>.csv</strong> (separatore ; o ,) e <strong>.xlsx / .xls</strong></div>
+        <div>&#x2705; Riconosce automaticamente i nomi delle colonne</div>
+        <div>&#x2705; Controlla duplicati per <strong>Codice Fiscale</strong> o <strong>Cognome + Nome + Data nascita</strong></div>
+        <div>&#x2705; Anteprima dei dati prima di confermare</div>
+        <div>&#x2705; <strong>Cognome e Nome</strong> vengono sempre convertiti in MAIUSCOLO</div>
+        <div>&#x2705; I record gi&agrave; presenti vengono saltati automaticamente</div>
+      </div>
+    </div>
+    <!-- COLONNE ATTESE -->
+    <div style="background:#fff;border:1.5px solid var(--mid);border-radius:10px;margin-bottom:18px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)">
+      <div style="background:linear-gradient(135deg,#1565C0,#0D47A1);color:#fff;padding:10px 16px;font-size:.82rem;font-weight:700">
+        &#x1F4CB; Colonne riconosciute nel file
+      </div>
+      <div style="padding:12px 16px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:.8rem">
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F464;</span><span><strong>Cognome</strong> <span style="color:var(--red);font-size:.73rem">&#x2014; obbligatorio</span></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F464;</span><span><strong>Nome</strong> <span style="color:var(--red);font-size:.73rem">&#x2014; obbligatorio</span></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F511;</span><span><strong>Codice fiscale</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F4C5;</span><span><strong>Data di nascita</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F3D9;</span><span><strong>Comune di nascita</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F3E0;</span><span><strong>Indirizzo completo</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F4C5;</span><span><strong>Data di adesione</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x1F4CB;</span><span><strong>Tipologia pratica</strong></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px;padding:5px 8px;background:#f5f9ff;border-radius:6px;border:1px solid #dce8fc">
+          <span>&#x2705;</span><span><strong>Stato pratica</strong></span>
+        </div>
+      </div>
+    </div>
+    <!-- DROP ZONE -->
+    <div id="imp-drop-outer" style="background:#fff;border-radius:10px;border:2px dashed #1565C0;margin-bottom:18px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)">
+      <div id="imp-drop-zone" style="padding:32px 24px;text-align:center;cursor:pointer;transition:.2s;position:relative"
+        ondragover="impDragOver(event)" ondragleave="impDragLeave(event)" ondrop="impDrop(event)">
+        <input type="file" id="imp-file-input" accept=".csv,.xlsx,.xls" style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%" onchange="importTabFile(event)">
+        <div style="font-size:2.8rem;margin-bottom:8px">&#x1F4C2;</div>
+        <div style="font-weight:700;color:#1565C0;font-size:.98rem;margin-bottom:4px">Trascina qui il file oppure clicca per selezionarlo</div>
+        <div style="font-size:.78rem;color:#888">Formati supportati: .csv &bull; .xlsx &bull; .xls</div>
+      </div>
+      <div id="imp-file-info" style="display:none;padding:9px 18px;background:#E3F2FD;border-top:1px solid #bbdefb;font-size:.83rem;color:#0D47A1;font-weight:600">
+        &#x1F4C4; <span id="imp-fname"></span>
+      </div>
+    </div>
+    <!-- PROCESSING -->
+    <div id="imp-processing" style="display:none;text-align:center;padding:18px;color:#888;font-size:.88rem">&#x23F3; Lettura del file in corso&hellip;</div>
+    <!-- MAPPING MANUALE -->
+    <div id="imp-mapping-zone" style="display:none;background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:16px 18px;margin-bottom:18px">
+      <div style="font-weight:700;color:var(--gold);font-size:.88rem;margin-bottom:8px">&#x26A0;&#xFE0F; Abbinamento colonne manuale</div>
+      <p style="font-size:.82rem;color:#555;margin-bottom:10px">Non ho identificato automaticamente <strong>Cognome</strong> e/o <strong>Nome</strong>. Seleziona la colonna corrispondente:</p>
+      <div id="imp-mapping-fields" style="display:grid;grid-template-columns:1fr 1fr;gap:10px"></div>
+      <button class="btn" style="background:var(--gold);color:#fff;margin-top:12px" onclick="applyManualMapping()">&#x2705; Applica mappatura</button>
+    </div>
+    <!-- ANTEPRIMA -->
+    <div id="imp-preview-zone" style="display:none">
+      <div id="imp-summary-bar" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"></div>
+      <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap">
+        <button id="imp-btn-new" class="btn btn-primary" style="font-size:.78rem" onclick="impShowList(&apos;new&apos;)">&#x2705; Nuovi da importare (<span id="imp-cnt-new">0</span>)</button>
+        <button id="imp-btn-dup" class="btn btn-reset" style="font-size:.78rem;background:#FFF8E1;color:#a06a00;border:1.5px solid #C8860A" onclick="impShowList(&apos;dup&apos;)">&#x23ED; Gi&agrave; presenti &#x2014; saltati (<span id="imp-cnt-dup">0</span>)</button>
+      </div>
+      <div id="imp-table-wrap" style="max-height:340px;overflow-y:auto;border:1.5px solid #dee2e6;border-radius:8px;background:#fff;margin-bottom:14px">
+        <table style="width:100%;border-collapse:collapse;font-size:.79rem">
+          <thead>
+            <tr style="background:#1565C0;color:#fff;position:sticky;top:0;z-index:2">
+              <th style="padding:7px 10px;text-align:left">#</th>
+              <th style="padding:7px 10px;text-align:left">Cognome</th>
+              <th style="padding:7px 10px;text-align:left">Nome</th>
+              <th style="padding:7px 10px;text-align:left">Cod. Fiscale</th>
+              <th style="padding:7px 10px;text-align:left">Data Nasc.</th>
+              <th style="padding:7px 10px;text-align:left">Comune</th>
+              <th style="padding:7px 10px;text-align:left">Data Ades.</th>
+              <th style="padding:7px 10px;text-align:left">Tipologia</th>
+              <th style="padding:7px 10px;text-align:left">Stato</th>
+            </tr>
+          </thead>
+          <tbody id="imp-tbody"></tbody>
+        </table>
+      </div>
+      <div style="background:#f8f9fa;border:1px solid var(--mid);border-radius:8px;padding:12px 16px;margin-bottom:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:.82rem">
+        <span style="font-weight:700;color:#555">Valori di default per i campi mancanti:</span>
+        <div style="display:flex;align-items:center;gap:6px">
+          <label style="color:#555;font-size:.78rem;font-weight:700">Tipologia:</label>
+          <select id="imp-def-tipo" style="border:1.5px solid var(--mid);border-radius:6px;padding:5px 9px;font-size:.8rem;background:#fff">
+            <option>Nuova Delega</option><option>Variazione</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <label style="color:#555;font-size:.78rem;font-weight:700">Stato:</label>
+          <select id="imp-def-stato" style="border:1.5px solid var(--mid);border-radius:6px;padding:5px 9px;font-size:.8rem;background:#fff">
+            <option>Da Caricare</option><option>Approvata</option><option>Sospesa</option><option>Rifiutata</option><option>In Attesa</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;padding:6px 0 10px">
+        <button id="imp-btn-confirm" class="btn btn-success" style="font-size:.88rem;padding:9px 22px" onclick="impConfirm()">&#x2705; Conferma importazione</button>
+        <button class="btn btn-reset" style="background:#eee;color:#555;border:1.5px solid #ccc;font-size:.88rem" onclick="impReset()">&#x2715; Annulla e ricomincia</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- TAB: STATISTICHE -->
+<div id="tab-stats" class="tab-panel">
+  <div style="padding:16px 24px;background:var(--off);border-bottom:1px solid var(--mid);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span style="font-weight:700;color:var(--drk);font-size:.95rem">📊 Dashboard Statistiche — <span id="stats-total-label" style="color:var(--red)"></span></span>
+    <button class="btn btn-primary" onclick="renderAllCharts()" style="font-size:.78rem">↺ Aggiorna grafici</button>
+  </div>
+
+  <!-- KPI row -->
+  <div id="kpi-row" style="display:flex;flex-wrap:wrap;gap:10px;padding:16px 24px 0"></div>
+
+  <!-- Charts grid -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px 24px;max-width:1200px">
+
+    <!-- Grafico 1: Torta stati -->
+    <div style="background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.09);padding:18px">
+      <div style="font-weight:700;font-size:.88rem;color:var(--drk);margin-bottom:12px">🟢 Distribuzione per Stato</div>
+      <canvas id="chart-stati" height="220"></canvas>
+      <div id="legend-stati" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;font-size:.75rem"></div>
+    </div>
+
+    <!-- Grafico 2: Barre tipologie -->
+    <div style="background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.09);padding:18px">
+      <div style="font-weight:700;font-size:.88rem;color:var(--drk);margin-bottom:12px">📋 Tipologie per Stato</div>
+      <canvas id="chart-tipo" height="220"></canvas>
+    </div>
+
+    <!-- Grafico 3: Andamento mensile (full width) -->
+    <div style="background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.09);padding:18px;grid-column:1/-1">
+      <div style="font-weight:700;font-size:.88rem;color:var(--drk);margin-bottom:12px">📅 Andamento Temporale — Pratiche per Mese di Adesione</div>
+      <canvas id="chart-mesi" height="160"></canvas>
+    </div>
+
+    <!-- Grafico 4: Classifica operatori -->
+    <div style="background:#fff;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.09);padding:18px;grid-column:1/-1">
+      <div style="font-weight:700;font-size:.88rem;color:var(--drk);margin-bottom:12px">👤 Pratiche per Operatore</div>
+      <canvas id="chart-op" height="120"></canvas>
+    </div>
+
+  </div>
+</div>
+
+<!-- TAB: GESTIONE DATABASE -->
+<div id="tab-manage" class="tab-panel">
+  <div class="form-wrap">
+    <div class="form-card" style="max-width:700px">
+      <div class="form-title" style="background:linear-gradient(135deg,#8B0000,#C0272D)">⚙️ GESTIONE DATABASE</div>
+      <div style="padding:20px;display:flex;flex-direction:column;gap:14px">
+        <div style="background:#E8F5E9;border:1.5px solid #1A5C38;border-radius:8px;padding:14px;font-size:.85rem;color:#1A5C38">
+          <strong>💾 Salvataggio automatico attivo</strong><br>
+          Tutte le modifiche (inserimenti, modifiche, eliminazioni) vengono salvate automaticamente nel browser.
+          I dati rimangono disponibili al prossimo accesso senza dover esportare nulla.
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-success" onclick="exportCSV()">📥 Esporta CSV</button>
+          <button class="btn" style="background:#1565C0;color:#fff" onclick="exportJSON()">📦 Backup JSON</button>
+          <button class="btn" style="background:#6A1B9A;color:#fff" onclick="document.getElementById(&#39;import-json&#39;).click()">📤 Importa JSON</button>
+          <input type="file" id="import-json" accept=".json" style="display:none" onchange="importJSON(event)">
+        </div>
+        <!-- IMPORTA DA EXCEL/CSV -->
+        <div style="border-top:1px solid var(--mid);padding-top:14px">
+          <div style="font-size:.8rem;font-weight:700;color:#1565C0;margin-bottom:8px">📋 IMPORTA NOMINATIVI DA EXCEL / CSV</div>
+          <p style="font-size:.82rem;color:#555;margin-bottom:10px">
+            Carica un file <strong>CSV o Excel (.xlsx)</strong> con i nuovi nominativi. Il sistema confronterà automaticamente
+            i dati e importerà <strong>solo i record non ancora presenti</strong> nel database,
+            evitando duplicati. Il controllo avviene per <em>Codice Fiscale</em> (se presente) oppure per <em>Cognome + Nome + Data di nascita</em>.
+          </p>
+          <div style="background:#E3F2FD;border:1.5px solid #1565C0;border-radius:8px;padding:12px;margin-bottom:10px;font-size:.8rem;color:#0D47A1">
+            <strong>📌 Colonne attese nel file:</strong> Cognome, Nome, Codice fiscale, Data di nascita, Comune di nascita, Indirizzo completo, Data di adesione, Tipologia pratica, Stato pratica<br>
+            <span style="opacity:.8">I nomi delle colonne non devono essere esattamente uguali — il sistema li riconosce automaticamente.</span>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button class="btn" style="background:#1565C0;color:#fff" onclick="document.getElementById(&#39;import-csv-xlsx&#39;).click()">
+              📂 Scegli file CSV / Excel
+            </button>
+            <input type="file" id="import-csv-xlsx" accept=".csv,.xlsx,.xls" style="display:none" onchange="importCSVorXLSX(event)">
+            <span id="import-file-name" style="font-size:.8rem;color:#888;font-style:italic">Nessun file selezionato</span>
+          </div>
+          <!-- ANTEPRIMA RISULTATO IMPORT -->
+          <div id="import-preview" style="display:none;margin-top:14px">
+            <div id="import-summary" style="padding:10px 14px;border-radius:7px;margin-bottom:10px;font-size:.85rem;font-weight:600"></div>
+            <div id="import-new-list" style="max-height:260px;overflow-y:auto;border:1.5px solid #1565C0;border-radius:8px;background:#fff"></div>
+            <div style="display:flex;gap:10px;margin-top:10px">
+              <button id="btn-confirm-import" class="btn" style="background:#1A5C38;color:#fff" onclick="confirmImportCSV()">✅ Conferma importazione</button>
+              <button class="btn btn-reset" onclick="cancelImportCSV()">✕ Annulla</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid var(--mid);padding-top:14px">
+          <div style="font-size:.8rem;font-weight:700;color:#555;margin-bottom:8px">RIPRISTINA DATI ORIGINALI</div>
+          <p style="font-size:.82rem;color:#777;margin-bottom:10px">Questa operazione elimina tutte le modifiche e ricarica i dati originali del file.</p>
+          <button class="btn" style="background:#C0272D;color:#fff" onclick="confirmReset()">🗑️ Ripristina dati originali</button>
+        </div>
+        <div style="border-top:1px solid var(--mid);padding-top:14px">
+          <div style="font-size:.8rem;font-weight:700;color:#8B0000;margin-bottom:8px">⚠️ CANCELLA TUTTI I RECORD</div>
+          <p style="font-size:.82rem;color:#777;margin-bottom:10px">Questa operazione <strong>elimina definitivamente tutti i record</strong> dal database, lasciandolo vuoto. L'operazione non può essere annullata.</p>
+          <button class="btn" style="background:#8B0000;color:#fff;border:2px solid #8B0000" onclick="confirmDeleteAll()">🗑️ Cancella tutti i record</button>
+        </div>
+        <div id="manage-stats" style="font-size:.82rem;color:#555;border-top:1px solid var(--mid);padding-top:14px"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- OVERLAY MODIFICA -->
+<div class="overlay" id="edit-overlay" onclick="closeEditOverlay(event)">
+  <div class="card" style="max-width:700px">
+    <div class="card-hdr" style="background:linear-gradient(135deg,var(--gold),#a06a00)">
+      <h2 id="edit-title">✏️ Modifica Pratica</h2>
+      <button class="close-btn" onclick="closeEditOverlay()">✕</button>
+    </div>
+    <div style="padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:12px" id="edit-body"></div>
+    <div style="padding:12px 18px;border-top:1px solid var(--mid);background:var(--off);display:flex;gap:10px">
+      <button class="btn btn-success" onclick="saveEdit()">💾 Salva modifiche</button>
+      <button class="btn btn-reset" style="background:#eee;color:#555;border:1.5px solid #ccc" onclick="closeEditOverlay()">Annulla</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="overlay" id="overlay" onclick="closeCard(event)">
+  <div class="card">
+    <div class="card-hdr">
+      <h2 id="card-title">Dettaglio Pratica</h2>
+      <button class="close-btn" onclick="closeCard()">✕</button>
+    </div>
+    <div class="card-body" id="card-body"></div>
+  </div>
+</div>
+
+<div class="footer">FILCA CISL Valle d'Aosta — Dati riservati — Solo uso interno</div>
+
+<script>
+const BASE_DATA = [{"Nome": "ABDELLATTIF", "Cognome": "BANI", "Data di nascita": "24-06-2005", "Comune di nascita": "AOSTA", "Codice fiscale": "BNABLL05H24A326K", "Indirizzo completo": "VIA PIERINO CHANOUX 102 AO", "Data di adesione": "19-03-2026", "Data presentazione": "31-03-2026 09:50:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "ABDERRAHIM", "Cognome": "BEN KHALED", "Data di nascita": "24-05-1993", "Comune di nascita": "MAROCCO", "Codice fiscale": "", "Indirizzo completo": "VIA VECCHIA BS", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:58", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "ABDERRAHMANE", "Cognome": "RIOUCHE", "Data di nascita": "01-01-1958", "Comune di nascita": "MAROCCO", "Codice fiscale": "RCHBRR58A01Z3P0T", "Indirizzo completo": "LOCALITA' CHEZ CROISET, 4 AO", "Data di adesione": "22-10-2025", "Data presentazione": "31-03-2026 09:50:44", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ABDOUL HAPHIZOU", "Cognome": "SAMBARE", "Data di nascita": "28-09-2004", "Comune di nascita": "BURKINA FASO", "Codice fiscale": "SMBBLH04P28Z354H", "Indirizzo completo": "VIA SAN ROCCO 7 TO", "Data di adesione": "03-03-2026", "Data presentazione": "31-03-2026 16:59:10", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "ABDOULLAH", "Cognome": "EL AMRANI", "Data di nascita": "25-10-1999", "Comune di nascita": "MAROCCO", "Codice fiscale": "LMRBLL99R25Z330Z", "Indirizzo completo": "VIA HUGONIN AO", "Data di adesione": "31-03-2026", "Data presentazione": "31-03-2026 16:02:25", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "AHMED", "Cognome": "ELAZYZY", "Data di nascita": "01-01-1995", "Comune di nascita": "MAROCCO", "Codice fiscale": "LZYHMD95A01Z330O", "Indirizzo completo": "FRAZIONE REMA, 16 AO", "Data di adesione": "24-02-2026", "Data presentazione": "03-03-2026 08:47:15", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "AHMED", "Cognome": "ELAZYZY", "Data di nascita": "01-01-1995", "Comune di nascita": "MAROCCO", "Codice fiscale": "LZYHMD95A01Z330O", "Indirizzo completo": "FRAZIONE REMA, 16 AO", "Data di adesione": "24-02-2026", "Data presentazione": "31-03-2026 09:50:49", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "ALBION", "Cognome": "KODRALIU", "Data di nascita": "20-02-2000", "Comune di nascita": "KOSOVO", "Codice fiscale": "KDRLBN00B20Z160V", "Indirizzo completo": "CORSO SAINT MARTIN DE CORLEANS 181 AO", "Data di adesione": "10-02-2026", "Data presentazione": "31-03-2026 09:50:45", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ALESSANDRO", "Cognome": "ROSSETTI", "Data di nascita": "22-05-1963", "Comune di nascita": "'PREMOSELLO-CHIOVENDA", "Codice fiscale": "RSSLSN63E22H037G", "Indirizzo completo": "LOCALITA' VEYNES 1/A AO", "Data di adesione": "19-03-2026", "Data presentazione": "31-03-2026 09:50:55", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANDREA", "Cognome": "LUCCHETTI", "Data di nascita": "26-07-2002", "Comune di nascita": "AOSTA", "Codice fiscale": "LCCNDR02L26A326S", "Indirizzo completo": "VIA MONTMAYEUR 37 AO", "Data di adesione": "09-12-2025", "Data presentazione": "31-03-2026 09:50:45", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANDREA", "Cognome": "GAGLIANO", "Data di nascita": "23-05-1973", "Comune di nascita": "AOSTA", "Codice fiscale": "GGLNDR73E23A326U", "Indirizzo completo": "VIA PLAN DES RIVES 7 AO", "Data di adesione": "09-03-2026", "Data presentazione": "31-03-2026 09:50:46", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANGELO", "Cognome": "CACCIATORE", "Data di nascita": "12-11-1967", "Comune di nascita": "SAN GIORGIO MORGETO", "Codice fiscale": "CCCNGL67S12H889Q", "Indirizzo completo": "FRAZIONE PLAN FELINAZ 201 AO", "Data di adesione": "07-12-2025", "Data presentazione": "31-03-2026 09:50:45", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANGELO", "Cognome": "POLIMENI", "Data di nascita": "24-03-1974", "Comune di nascita": "AOSTA", "Codice fiscale": "PLMNGL74C24A326C", "Indirizzo completo": "VIA EPILAZ AO", "Data di adesione": "19-03-2026", "Data presentazione": "31-03-2026 09:50:55", "Tipologia pratica": "Variazione", "Stato pratica": "Rifiutata"}, {"Nome": "ANGELO", "Cognome": "SEMINARA", "Data di nascita": "20-12-1992", "Comune di nascita": "AOSTA", "Codice fiscale": "SMNNGL92T20A326R", "Indirizzo completo": "VIA MONTE EMILIUS 37/B AO", "Data di adesione": "23-02-2026", "Data presentazione": "31-03-2026 09:50:48", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANTONINO", "Cognome": "PANDOLFINO", "Data di nascita": "27-06-1964", "Comune di nascita": "MESSINA", "Codice fiscale": "PNDNNN64H27F158X", "Indirizzo completo": "VIA MONTMAYEUR 15 AO", "Data di adesione": "23-02-2026", "Data presentazione": "31-03-2026 09:50:48", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ANTONIO", "Cognome": "SORRENTI", "Data di nascita": "02-01-1964", "Comune di nascita": "SAN GIORGIO MORGETO", "Codice fiscale": "SRRNTN64A02H889B", "Indirizzo completo": "VIA LUNGO DORA 17 AO", "Data di adesione": "21-10-2025", "Data presentazione": "31-03-2026 09:50:44", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ASHIKUR", "Cognome": "RAHMAN", "Data di nascita": "01-08-2004", "Comune di nascita": "BANGLADESH", "Codice fiscale": "RHMSKR04M01Z249S", "Indirizzo completo": "", "Data di adesione": "04-02-2026", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "ASHIKUR", "Cognome": "RAHMAN", "Data di nascita": "01-08-2004", "Comune di nascita": "BANGLADESH", "Codice fiscale": "RHMSKR04M01Z249S", "Indirizzo completo": "", "Data di adesione": "04-02-2026", "Data presentazione": "31-03-2026 09:50:49", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "AZEDDINE", "Cognome": "LEMYSSER", "Data di nascita": "12-06-1997", "Comune di nascita": "MAROCCO", "Codice fiscale": "LMYZDN97H12Z330Q", "Indirizzo completo": "VIA DANTE ALIGHIERI LC", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:57", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "BILAL", "Cognome": "SALAH", "Data di nascita": "01-04-1999", "Comune di nascita": "EGITTO", "Codice fiscale": "SLHBLL99D01Z336N", "Indirizzo completo": "VIA BRENTA MI", "Data di adesione": "27-10-2025", "Data presentazione": "11-03-2026 15:12:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "BOUCHTA", "Cognome": "LAAYOUNI", "Data di nascita": "26-01-1979", "Comune di nascita": "MAROCCO", "Codice fiscale": "LYNBHT79A26Z330J", "Indirizzo completo": "FRAZIONE LA GRENADE 54 AO", "Data di adesione": "12-01-2026", "Data presentazione": "27-02-2026 08:37:13", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "BOUZAYANE", "Cognome": "EL JAAFARY", "Data di nascita": "01-04-1995", "Comune di nascita": "MAROCCO", "Codice fiscale": "LJFBYN95D01Z330D", "Indirizzo completo": "VIA VECTION 6 AO", "Data di adesione": "21-10-2025", "Data presentazione": "31-03-2026 09:50:44", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "BRENDI", "Cognome": "GJYLI", "Data di nascita": "12-12-2001", "Comune di nascita": "ALESSANDRIA", "Codice fiscale": "GJYBND01T12A182D", "Indirizzo completo": "VIA TROMEN 34 AO", "Data di adesione": "03-03-2026", "Data presentazione": "31-03-2026 16:59:10", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "CHRISTOPER", "Cognome": "ARELOBHOR", "Data di nascita": "24-12-1988", "Comune di nascita": "NIGERIA", "Codice fiscale": "", "Indirizzo completo": "VIA PRISCIALA NO", "Data di adesione": "28-10-2025", "Data presentazione": "11-03-2026 15:12:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "CIPRIAN IONUT", "Cognome": "LUCACI", "Data di nascita": "27-12-1988", "Comune di nascita": "ROMANIA", "Codice fiscale": "LCCCRN88T27Z129M", "Indirizzo completo": "LOCALITA' FABBRICA 121 AO", "Data di adesione": "21-10-2025", "Data presentazione": "31-03-2026 09:50:47", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "CONSTANTIN", "Cognome": "HULUB", "Data di nascita": "02-05-1970", "Comune di nascita": "ROMANIA", "Codice fiscale": "HLBCST70E02Z129K", "Indirizzo completo": "VIA GRANDE ROCHERE 22 AO", "Data di adesione": "25-02-2026", "Data presentazione": "31-03-2026 09:51:01", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "DANIELE DAVIDE", "Cognome": "GAROFALO", "Data di nascita": "06-09-2005", "Comune di nascita": "AOSTA", "Codice fiscale": "GRFDLD05P06A326Z", "Indirizzo completo": "RUE E. CHANOUX 2B AO", "Data di adesione": "19-03-2026", "Data presentazione": "31-03-2026 09:50:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "DANILO", "Cognome": "TACCONE", "Data di nascita": "30-04-2003", "Comune di nascita": "AOSTA", "Codice fiscale": "TCCDNL03D30A326Q", "Indirizzo completo": "FRAZIONE LA CURE DE CHEVROT 15 AO", "Data di adesione": "16-03-2026", "Data presentazione": "31-03-2026 16:59:10", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "DANUT", "Cognome": "RUSU", "Data di nascita": "17-09-1986", "Comune di nascita": "ROMANIA", "Codice fiscale": "RSUDNT86P17Z129W", "Indirizzo completo": "RUE CORRADO GEX 4 AO", "Data di adesione": "23-10-2025", "Data presentazione": "31-03-2026 09:50:42", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "DEEPAK", "Cognome": "SINGH", "Data di nascita": "16-11-1985", "Comune di nascita": "INDIA", "Codice fiscale": "", "Indirizzo completo": "VIA MILANO BS", "Data di adesione": "24-03-2026", "Data presentazione": "31-03-2026 09:50:56", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "DEMI", "Cognome": "PORLIOD", "Data di nascita": "04-02-1987", "Comune di nascita": "AOSTA", "Codice fiscale": "PRLDME87B04A326E", "Indirizzo completo": "FRAZ. CHAMPAGNET 11 AO", "Data di adesione": "16-03-2026", "Data presentazione": "31-03-2026 09:50:53", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "EL MOSTAFA", "Cognome": "FARJAOUI", "Data di nascita": "16-08-1964", "Comune di nascita": "MAROCCO", "Codice fiscale": "FRJLST64M16Z330A", "Indirizzo completo": "VIA IVREA 106 TO", "Data di adesione": "17-03-2026", "Data presentazione": "31-03-2026 09:50:50", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ELSAYED", "Cognome": "AHMED ABDELAZIZ LABIB", "Data di nascita": "23-01-1979", "Comune di nascita": "EGITTO", "Codice fiscale": "", "Indirizzo completo": "VIA SONNINO MI", "Data di adesione": "10-10-2025", "Data presentazione": "11-03-2026 15:12:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "ERJON", "Cognome": "DAKO", "Data di nascita": "14-06-1978", "Comune di nascita": "ALBANIA", "Codice fiscale": "DKARJN78H14Z100R", "Indirizzo completo": "VIA A. GRAMSCI 56 PG", "Data di adesione": "22-10-2025", "Data presentazione": "31-03-2026 09:50:49", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "ERJON", "Cognome": "DAKO", "Data di nascita": "14-06-1978", "Comune di nascita": "ALBANIA", "Codice fiscale": "DKARJN78H14Z100R", "Indirizzo completo": "VIA A. GRAMSCI 56 PG", "Data di adesione": "22-10-2025", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "EZIO", "Cognome": "RIVA ROVEDA", "Data di nascita": "09-10-1982", "Comune di nascita": "CASTELLAMONTE", "Codice fiscale": "RVRZEI82R09C133L", "Indirizzo completo": "VIA S. PIETRO F.NE PAGLIE TO", "Data di adesione": "10-02-2026", "Data presentazione": "31-03-2026 09:50:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "FAROUK", "Cognome": "SOMRANI", "Data di nascita": "05-09-1976", "Comune di nascita": "TUNISIA", "Codice fiscale": "SMRFRK76P05Z352G", "Indirizzo completo": "FRAZIONE MAZOD 11 AO", "Data di adesione": "31-03-2026", "Data presentazione": "31-03-2026 19:30:24", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "FERRAH", "Cognome": "SATIFI", "Data di nascita": "20-03-1978", "Comune di nascita": "MAROCCO", "Codice fiscale": "", "Indirizzo completo": "VIA ONTINI BS", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:58", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "FIDEL", "Cognome": "BALINT", "Data di nascita": "16-05-1962", "Comune di nascita": "ROMANIA", "Codice fiscale": "BLNFDL62E16Z129O", "Indirizzo completo": "FRAZIONE LA FABRIQUE 121 AO", "Data di adesione": "21-10-2025", "Data presentazione": "31-03-2026 09:50:47", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "FLAMUR", "Cognome": "KODRALIU", "Data di nascita": "30-01-2001", "Comune di nascita": "KOSOVO", "Codice fiscale": "KDRFMR01A30Z160O", "Indirizzo completo": "VIA MONTE EMILIUS 15 AO", "Data di adesione": "18-02-2026", "Data presentazione": "31-03-2026 09:50:46", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "FLAVIO", "Cognome": "TRENTAZ", "Data di nascita": "27-04-1970", "Comune di nascita": "AOSTA", "Codice fiscale": "TRNFLV70D27A326S", "Indirizzo completo": "FRAZIONE CLUT 6 AO", "Data di adesione": "24-02-2026", "Data presentazione": "31-03-2026 09:50:46", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "FRANCESCO", "Cognome": "ROTELLA", "Data di nascita": "11-02-1962", "Comune di nascita": "GIMIGLIANO", "Codice fiscale": "RTLFNC62B11E031G", "Indirizzo completo": "VIA GIOTTO 14 TO", "Data di adesione": "17-03-2026", "Data presentazione": "31-03-2026 09:50:50", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "FRANCO", "Cognome": "CHIAVETTA", "Data di nascita": "21-09-1973", "Comune di nascita": "CATANIA", "Codice fiscale": "CHVFNC73P21C351K", "Indirizzo completo": "VIA CATANIA 61 EN", "Data di adesione": "06-03-2026", "Data presentazione": "31-03-2026 09:50:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "FRED OSAZUWA", "Cognome": "UWADIA", "Data di nascita": "12-02-1983", "Comune di nascita": "NIGERIA", "Codice fiscale": "WDUFDS83B12Z335R", "Indirizzo completo": "VIA CHIAVERANO TO", "Data di adesione": "23-01-2026", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "FRED OSAZUWA", "Cognome": "UWAIDA", "Data di nascita": "12-02-1983", "Comune di nascita": "NIGERIA", "Codice fiscale": "", "Indirizzo completo": "VIA CHIAVERANO TO", "Data di adesione": "23-01-2026", "Data presentazione": "31-03-2026 09:50:49", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "GABRIELE", "Cognome": "TEBANO", "Data di nascita": "29-03-2006", "Comune di nascita": "AOSTA", "Codice fiscale": "TBNGRL06C29A326P", "Indirizzo completo": "FRAZIONE FOLLIEX 20 AO", "Data di adesione": "24-02-2026", "Data presentazione": "27-02-2026 08:37:13", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "GASPARE", "Cognome": "DE LUCA", "Data di nascita": "14-03-1980", "Comune di nascita": "PALERMO", "Codice fiscale": "DLCGPR80C14G273E", "Indirizzo completo": "VIA CHAMBERY 176 AO", "Data di adesione": "12-02-2026", "Data presentazione": "31-03-2026 09:50:47", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "GIANLUCA", "Cognome": "GIGLIO", "Data di nascita": "29-05-1975", "Comune di nascita": "AOSTA", "Codice fiscale": "GGLGLC75E29A326L", "Indirizzo completo": "VIA PARIGI, 33 AO", "Data di adesione": "16-03-2026", "Data presentazione": "31-03-2026 09:51:00", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "GIANLUCA", "Cognome": "LUCCHETTI", "Data di nascita": "13-03-1970", "Comune di nascita": "AOSTA", "Codice fiscale": "LCCGLC70C13A326Z", "Indirizzo completo": "VIA BINEL, 15 AO", "Data di adesione": "16-03-2026", "Data presentazione": "31-03-2026 09:50:50", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "GIUSEPPE", "Cognome": "MARCHETTA", "Data di nascita": "20-06-1978", "Comune di nascita": "POLISTENA", "Codice fiscale": "MRCGPP78H20G791L", "Indirizzo completo": "LOCALITA' PESSOLIN, 3 AO", "Data di adesione": "21-11-2025", "Data presentazione": "31-03-2026 09:50:43", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "GODWIN JERRY", "Cognome": "EHIS", "Data di nascita": "15-03-1982", "Comune di nascita": "NIGERIA", "Codice fiscale": "HSEGWN82C15Z335R", "Indirizzo completo": "VIA TORINO TO", "Data di adesione": "27-02-2026", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "GODWIN JERRY", "Cognome": "EHIS", "Data di nascita": "15-03-1982", "Comune di nascita": "NIGERIA", "Codice fiscale": "", "Indirizzo completo": "VIA TORINO TO", "Data di adesione": "27-02-2026", "Data presentazione": "31-03-2026 09:50:57", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "HAMZA", "Cognome": "EL GADDA", "Data di nascita": "20-04-2004", "Comune di nascita": "MAROCCO", "Codice fiscale": "LGDHMZ04D20Z330O", "Indirizzo completo": "VIA GIARDINI AO", "Data di adesione": "20-02-2026", "Data presentazione": "27-02-2026 08:37:13", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "HICHAM", "Cognome": "MORSALINE", "Data di nascita": "13-02-1983", "Comune di nascita": "MAROCCO", "Codice fiscale": "MRSHHM83B13Z330T", "Indirizzo completo": "LOC. CLOS SAVIN 25 AO", "Data di adesione": "02-10-2025", "Data presentazione": "27-02-2026 08:37:13", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "ISMAIL", "Cognome": "CAMARA", "Data di nascita": "01-02-2006", "Comune di nascita": "GAMBIA", "Codice fiscale": "CMRSML06B01Z317Z", "Indirizzo completo": "VIA VALENTINO CERRUTI 5 S BI", "Data di adesione": "09-03-2026", "Data presentazione": "31-03-2026 09:50:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "JORGE ERNESTO", "Cognome": "MARTINEZ SANCHEZ", "Data di nascita": "25-04-1988", "Comune di nascita": "PERU'", "Codice fiscale": "MRTJGR88D25Z611Y", "Indirizzo completo": "STRADA DELLA CONSOLATA 2 AO", "Data di adesione": "18-03-2026", "Data presentazione": "31-03-2026 16:59:11", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "KLAJDI", "Cognome": "PJOLLAJ", "Data di nascita": "09-11-2001", "Comune di nascita": "ALBANIA", "Codice fiscale": "PJLKJD01S09Z100H", "Indirizzo completo": "FRAZIONE RHINS 11 AO", "Data di adesione": "13-03-2026", "Data presentazione": "31-03-2026 09:50:53", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "LEKBIR", "Cognome": "EL MAADOUR", "Data di nascita": "10-09-1975", "Comune di nascita": "MAROCCO", "Codice fiscale": "LMDLBR75P10Z330K", "Indirizzo completo": "VIA NAZIONALE PER DONNAS 61 AO", "Data di adesione": "10-11-2025", "Data presentazione": "31-03-2026 09:50:43", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "LEONARDO", "Cognome": "VONA", "Data di nascita": "04-05-2008", "Comune di nascita": "AOSTA", "Codice fiscale": "VNOLRD08E04A326D", "Indirizzo completo": "LOC. LES CONDEMINES 8 AO", "Data di adesione": "09-03-2026", "Data presentazione": "31-03-2026 09:50:50", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "LUCIANO", "Cognome": "SEMINARA", "Data di nascita": "13-12-1973", "Comune di nascita": "TAURIANOVA", "Codice fiscale": "SMNLCN73T13L063K", "Indirizzo completo": "FRAZIONE VERCELLOD 34 AO", "Data di adesione": "23-02-2026", "Data presentazione": "31-03-2026 09:50:48", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "LUIGI", "Cognome": "MACRI'", "Data di nascita": "24-11-1970", "Comune di nascita": "POLISTENA", "Codice fiscale": "MCRLGU70S24G791Q", "Indirizzo completo": "VILLAGGIO EPILLOD 15 AO", "Data di adesione": "27-03-2026", "Data presentazione": "31-03-2026 09:51:01", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "LUIGINO", "Cognome": "MIGLIORIN", "Data di nascita": "07-10-1979", "Comune di nascita": "IVREA", "Codice fiscale": "MGLLGN79R07E379B", "Indirizzo completo": "CORSO MASSIMO D'AZEGLIO 6 TO", "Data di adesione": "24-03-2026", "Data presentazione": "31-03-2026 09:50:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "MAHMOUD SALAH ZAKY", "Cognome": "GADALLA", "Data di nascita": "20-11-1985", "Comune di nascita": "EGITTO", "Codice fiscale": "GDLMMD85S20Z336O", "Indirizzo completo": "VIA CEVA TO", "Data di adesione": "10-10-2025", "Data presentazione": "31-03-2026 09:50:43", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MARCELLO", "Cognome": "GUARAGNA", "Data di nascita": "25-09-1988", "Comune di nascita": "BELVEDERE MARITTIMO", "Codice fiscale": "GRGMCL88P25A773V", "Indirizzo completo": "VIA CADUTI DELLA LIBERTA' 26 AO", "Data di adesione": "27-03-2026", "Data presentazione": "31-03-2026 09:51:00", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MASSIMILIANO", "Cognome": "GIOVINAZZO", "Data di nascita": "29-07-1978", "Comune di nascita": "POLISTENA", "Codice fiscale": "GVNMSM78L29G791U", "Indirizzo completo": "VIA KAOLACK 58 AO", "Data di adesione": "26-03-2026", "Data presentazione": "31-03-2026 16:59:11", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MATTEO", "Cognome": "IENARO", "Data di nascita": "09-06-1995", "Comune di nascita": "AOSTA", "Codice fiscale": "NRIMTT95H09A326H", "Indirizzo completo": "VIA CROIX NOIRE 18 AO", "Data di adesione": "16-03-2026", "Data presentazione": "31-03-2026 16:59:11", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "MATTIA", "Cognome": "AGOSTINO", "Data di nascita": "10-08-2005", "Comune di nascita": "AOSTA", "Codice fiscale": "GSTMTT05M10A326M", "Indirizzo completo": "VIA J.C. MOCHET AO", "Data di adesione": "26-03-2026", "Data presentazione": "31-03-2026 09:50:56", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "MICHELE", "Cognome": "TIMPANO", "Data di nascita": "03-09-1984", "Comune di nascita": "CINQUEFRONDI", "Codice fiscale": "TMPMHL84P03C710T", "Indirizzo completo": "VILLAGGIO CHARIETTE, 13 AO", "Data di adesione": "09-02-2026", "Data presentazione": "31-03-2026 09:50:45", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MICHELE", "Cognome": "SORBARA", "Data di nascita": "18-03-1967", "Comune di nascita": "SAN GIORGIO MORGETO", "Codice fiscale": "SRBMHL67C18H889P", "Indirizzo completo": "FRAZIONE LA CURE DE CHEVROT 23 AO", "Data di adesione": "11-02-2026", "Data presentazione": "31-03-2026 09:50:46", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MICHELE", "Cognome": "CHABOD", "Data di nascita": "02-06-1989", "Comune di nascita": "AOSTA", "Codice fiscale": "CHBMHL89H02A326W", "Indirizzo completo": "FRAZ. FOURNIER 26/A AO", "Data di adesione": "19-03-2026", "Data presentazione": "31-03-2026 09:50:54", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "MOHAMED BEN", "Cognome": "YOUSSEF", "Data di nascita": "24-11-1968", "Comune di nascita": "TUNISIA", "Codice fiscale": "YSSMMD68S24Z352T", "Indirizzo completo": "FRAZIONE CLAPPEY 24 AO", "Data di adesione": "17-10-2025", "Data presentazione": "31-03-2026 09:50:44", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MOHAMED EL M", "Cognome": "SAGHIR", "Data di nascita": "15-12-1965", "Comune di nascita": "MAROCCO", "Codice fiscale": "SGHMMD65T15Z330W", "Indirizzo completo": "FRAZIONE ARENSOD 30 AO", "Data di adesione": "19-02-2026", "Data presentazione": "31-03-2026 09:50:47", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MOHAMMED", "Cognome": "BEDRAOUI", "Data di nascita": "29-03-1993", "Comune di nascita": "MAROCCO", "Codice fiscale": "BDRMMM93C29Z330L", "Indirizzo completo": "LOC.PANORAM", "Data di adesione": "27-02-2026", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "MOHAMMED", "Cognome": "BEDRAOUI", "Data di nascita": "29-03-1993", "Comune di nascita": "MAROCCO", "Codice fiscale": "BDRMMM93C29Z330L", "Indirizzo completo": "VIA PANORAMA", "Data di adesione": "27-02-2026", "Data presentazione": "31-03-2026 09:50:47", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "MOHAMMED", "Cognome": "CHARKI", "Data di nascita": "01-07-1985", "Comune di nascita": "MAROCCO", "Codice fiscale": "CHRMMM85L01Z330W", "Indirizzo completo": "VIA TOLLEN AO", "Data di adesione": "31-03-2026", "Data presentazione": "31-03-2026 16:02:25", "Tipologia pratica": "Variazione", "Stato pratica": "Rifiutata"}, {"Nome": "MORENO", "Cognome": "PEROTTI GAMACCHIO", "Data di nascita": "21-04-1970", "Comune di nascita": "IVREA", "Codice fiscale": "PRTMRN70D21E379C", "Indirizzo completo": "VIA TORINO 25 TO", "Data di adesione": "11-03-2026", "Data presentazione": "31-03-2026 09:50:53", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "MOSTAFA'", "Cognome": "TALANE", "Data di nascita": "27-07-1982", "Comune di nascita": "MAROCCO", "Codice fiscale": "", "Indirizzo completo": "FRAZIONE TISSORET AO", "Data di adesione": "25-03-2026", "Data presentazione": "31-03-2026 09:50:56", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "MUSTAPHA", "Cognome": "LADAIRI", "Data di nascita": "27-05-1979", "Comune di nascita": "MAROCCO", "Codice fiscale": "LDRMTP79E27Z330Q", "Indirizzo completo": "FRAZIONE LE SUIL 9 AO", "Data di adesione": "07-11-2025", "Data presentazione": "31-03-2026 09:50:42", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "MYKOLA", "Cognome": "UNDIRENKO", "Data di nascita": "01-10-1994", "Comune di nascita": "GEORGIA", "Codice fiscale": "NDRMKL94R01Z254D", "Indirizzo completo": "VIA VENTI SETTEMBRE BI", "Data di adesione": "09-03-2026", "Data presentazione": "31-03-2026 09:50:51", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "NDRICIM", "Cognome": "HYKA", "Data di nascita": "08-12-1974", "Comune di nascita": "ALBANIA", "Codice fiscale": "HYKNRC74T08Z100Q", "Indirizzo completo": "VIALE GIORGIO CARREL 39 AO", "Data di adesione": "09-02-2026", "Data presentazione": "27-02-2026 08:37:13", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "NOLAN", "Cognome": "SANTONOCITO", "Data di nascita": "02-12-1977", "Comune di nascita": "MAGENTA", "Codice fiscale": "", "Indirizzo completo": "VIA CORRIDONI TO", "Data di adesione": "12-03-2026", "Data presentazione": "31-03-2026 09:50:59", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "OTHMANE", "Cognome": "FANNANE", "Data di nascita": "01-11-1996", "Comune di nascita": "MAROCCO", "Codice fiscale": "FNNTMN96S01Z330P", "Indirizzo completo": "FRAZIONE LA REMISE 35 AO", "Data di adesione": "10-02-2026", "Data presentazione": "31-03-2026 09:50:41", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "OUSSAMA", "Cognome": "ANNI", "Data di nascita": "24-06-2006", "Comune di nascita": "MAROCCO", "Codice fiscale": "NNASSM06H24Z330R", "Indirizzo completo": "VIA XXVI FEBBRAIO AO", "Data di adesione": "10-11-2025", "Data presentazione": "31-03-2026 09:50:42", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "OUSSAMA", "Cognome": "ANNI", "Data di nascita": "24-06-2006", "Comune di nascita": "MAROCCO", "Codice fiscale": "NNASSM06H24Z330R", "Indirizzo completo": "CS. XXVI FEBBRAIO AO", "Data di adesione": "10-11-2025", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "RACHID", "Cognome": "EL MANSOURI", "Data di nascita": "23-01-1982", "Comune di nascita": "MAROCCO", "Codice fiscale": "LMNRHD82A23Z330K", "Indirizzo completo": "VIA MESSIGNE 23 AO", "Data di adesione": "31-03-2026", "Data presentazione": "31-03-2026 19:30:24", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "RAZVAN MARIAN", "Cognome": "SOREANU", "Data di nascita": "01-07-2001", "Comune di nascita": "ROMANIA", "Codice fiscale": "SRNRVN01L01Z129N", "Indirizzo completo": "LOC. LES ILES AO", "Data di adesione": "24-02-2026", "Data presentazione": "02-03-2026 10:09:55", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "RAZVAN MARIAN", "Cognome": "SOREANU", "Data di nascita": "01-07-2001", "Comune di nascita": "ROMANIA", "Codice fiscale": "", "Indirizzo completo": "LOC.LES ILES AO", "Data di adesione": "24-02-2026", "Data presentazione": "31-03-2026 09:50:50", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "REHAN", "Cognome": "ULLAH", "Data di nascita": "01-03-1998", "Comune di nascita": "PAKISTAN", "Codice fiscale": "LLHRHN98C01Z236F", "Indirizzo completo": "VIA GIUSEPPE MAZZINI 63 FM", "Data di adesione": "17-03-1998", "Data presentazione": "31-03-2026 09:50:54", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "REHMAN", "Cognome": "ULLAH", "Data di nascita": "20-05-1997", "Comune di nascita": "PAKISTAN", "Codice fiscale": "LLHRMN97E20Z236M", "Indirizzo completo": "PIAZZA EMILIO CHANOUX 2 AO", "Data di adesione": "18-03-2026", "Data presentazione": "31-03-2026 09:50:55", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ROBERTO", "Cognome": "AVATI", "Data di nascita": "26-04-1962", "Comune di nascita": "SVIZZERA", "Codice fiscale": "VTARRT62D26Z133U", "Indirizzo completo": "VIA PARIGI 56 AO", "Data di adesione": "13-10-2025", "Data presentazione": "31-03-2026 09:50:41", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ROBERTO", "Cognome": "ADDARIO", "Data di nascita": "15-11-1980", "Comune di nascita": "POLISTENA", "Codice fiscale": "DDRRRT80S15G791J", "Indirizzo completo": "VIA PASSERIN D'ENTRVES AO", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:58", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "ROBERTO", "Cognome": "GEMINI", "Data di nascita": "08-01-1965", "Comune di nascita": "MATELICA", "Codice fiscale": "GMNRRT65A08F051M", "Indirizzo completo": "FRAZIONE MONTAN AO", "Data di adesione": "26-03-2026", "Data presentazione": "31-03-2026 09:50:57", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SAID", "Cognome": "FANANE", "Data di nascita": "09-02-1990", "Comune di nascita": "MAROCCO", "Codice fiscale": "FNNSDA90B09Z330T", "Indirizzo completo": "VIA TOLLEY 5 AO", "Data di adesione": "04-12-2025", "Data presentazione": "31-03-2026 09:50:45", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SAID EL SAYED SHEH", "Cognome": "EL MENSHAWY", "Data di nascita": "16-01-1967", "Comune di nascita": "EGITTO", "Codice fiscale": "LMNSLS67A16Z336J", "Indirizzo completo": "VIA BRA 10 TO", "Data di adesione": "10-10-2025", "Data presentazione": "31-03-2026 09:50:43", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SALAHEDDINE", "Cognome": "ELINAMI", "Data di nascita": "25-02-2004", "Comune di nascita": "MAROCCO", "Codice fiscale": "LNMSHD04B25Z330Z", "Indirizzo completo": "VIA DELLA STAZIONE N?33 AO", "Data di adesione": "12-03-2026", "Data presentazione": "31-03-2026 09:50:53", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "SAMI", "Cognome": "MELKI", "Data di nascita": "15-11-1980", "Comune di nascita": "TUNISIA", "Codice fiscale": "MLKSMA80S15Z352Y", "Indirizzo completo": "FRAZIONE LILLAZ, 49 AO", "Data di adesione": "28-10-2025", "Data presentazione": "31-03-2026 09:50:43", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SAMIH", "Cognome": "CHARRADI", "Data di nascita": "16-04-1967", "Comune di nascita": "TUNISIA", "Codice fiscale": "CHRSMH67D16Z352U", "Indirizzo completo": "VIA CARABEL 8 AO", "Data di adesione": "22-10-2025", "Data presentazione": "31-03-2026 09:50:44", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SATINDER", "Cognome": "SINGH", "Data di nascita": "15-04-1981", "Comune di nascita": "INDIA", "Codice fiscale": "", "Indirizzo completo": "VIA MILANO BS", "Data di adesione": "24-03-2026", "Data presentazione": "31-03-2026 09:50:56", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "SHAHIN SHAGIA", "Cognome": "RAGEH ABDELHADY", "Data di nascita": "02-10-1977", "Comune di nascita": "EGITTO", "Codice fiscale": "", "Indirizzo completo": "VIA RICCIARELLI MI", "Data di adesione": "10-10-2025", "Data presentazione": "11-03-2026 15:12:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "SHANKY ABDELLA", "Cognome": "EL KOMY HANY", "Data di nascita": "19-03-1995", "Comune di nascita": "EGITTO", "Codice fiscale": "", "Indirizzo completo": "VIA BISERI MI", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:57", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Rifiutata"}, {"Nome": "SHPETIM", "Cognome": "TATANI", "Data di nascita": "19-03-1983", "Comune di nascita": "ALBANIA", "Codice fiscale": "TTNSPT83C19Z100M", "Indirizzo completo": "FRAZIONE FOLLIET 12 AO", "Data di adesione": "03-03-2026", "Data presentazione": "31-03-2026 09:50:48", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "SIMONE", "Cognome": "BENAZZO", "Data di nascita": "17-04-1981", "Comune di nascita": "BIELLA", "Codice fiscale": "BNZSMN81D17A859T", "Indirizzo completo": "VIA PIETRO MICCA 37 BI", "Data di adesione": "12-03-2026", "Data presentazione": "31-03-2026 09:50:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Approvata"}, {"Nome": "TIMOTEI", "Cognome": "TURCU", "Data di nascita": "07-01-1970", "Comune di nascita": "MOLDAVIA", "Codice fiscale": "TRCTMT70A07Z140B", "Indirizzo completo": "VIA GORKI MI", "Data di adesione": "07-01-1970", "Data presentazione": "31-03-2026 09:50:54", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "VASILE", "Cognome": "JUCU", "Data di nascita": "27-03-1979", "Comune di nascita": "ROMANIA", "Codice fiscale": "JCUVSL79C27Z129Z", "Indirizzo completo": "VIA DELLE CHIESE 13 TO", "Data di adesione": "11-03-2026", "Data presentazione": "31-03-2026 09:50:42", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "VINCENZO", "Cognome": "RAFFA", "Data di nascita": "13-07-1971", "Comune di nascita": "SAN GIORGIO MORGETO", "Codice fiscale": "RFFVCN71L13H889U", "Indirizzo completo": "VIA S ANSELMO 67 AO", "Data di adesione": "04-02-2026", "Data presentazione": "31-03-2026 09:50:55", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "WAIGH", "Cognome": "MOHAMED MAHMOUD", "Data di nascita": "20-11-1989", "Comune di nascita": "EGITTO", "Codice fiscale": "", "Indirizzo completo": "VIA PORPORA MI", "Data di adesione": "10-10-2025", "Data presentazione": "11-03-2026 15:12:52", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}, {"Nome": "WALLIS", "Cognome": "GRANGE", "Data di nascita": "19-06-2004", "Comune di nascita": "AOSTA", "Codice fiscale": "GRNWLS04H19A326I", "Indirizzo completo": "FRAZIONE MARSAN 28 AO", "Data di adesione": "12-02-2026", "Data presentazione": "31-03-2026 09:50:46", "Tipologia pratica": "Variazione", "Stato pratica": "Approvata"}, {"Nome": "YOUSSEF", "Cognome": "SADIKI", "Data di nascita": "13-08-1993", "Comune di nascita": "MAROCCO", "Codice fiscale": "", "Indirizzo completo": "VIA VECCHIA BS", "Data di adesione": "23-03-2026", "Data presentazione": "31-03-2026 09:50:58", "Tipologia pratica": "Nuova Delega", "Stato pratica": "Sospesa"}];
+
+// ── STORAGE ──────────────────────────────────────────────────────────
+const STORAGE_KEY = 'filca_vda_pratiche_v2';
+
+// ── ALLEGATI ──────────────────────────────────────────────────────────
+let pendingInsertFiles = [];
+let pendingEditFiles   = [];
+
+function fileIcon(name) {
+  const ext = (name||'').split('.').pop().toLowerCase();
+  const icons = {pdf:'📄',jpg:'🖼',jpeg:'🖼',png:'🖼',gif:'🖼',webp:'🖼',
+    doc:'📝',docx:'📝',xls:'📊',xlsx:'📊',ppt:'📋',pptx:'📋',
+    zip:'🗜',rar:'🗜','7z':'🗜',txt:'📃',csv:'📊',mp4:'🎬',mp3:'🎵'};
+  return icons[ext] || '📎';
+}
+function formatSize(bytes) {
+  if (!bytes) return '';
+  if (bytes < 1024) return bytes+'B';
+  if (bytes < 1048576) return (bytes/1024).toFixed(1)+'KB';
+  return (bytes/1048576).toFixed(1)+'MB';
+}
+
+function renderAttachList(containerId, files, context) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  el.innerHTML = files.map((f,i) => `
+    <div class="attach-item">
+      <span class="a-icon">${fileIcon(f.name)}</span>
+      <span class="a-name" title="${f.name}">${f.name}</span>
+      <span class="a-size">${formatSize(f.size)}</span>
+      ${f.data ? `<button class="a-dl" onclick="downloadAttachFromList('${context}',${i})">⬇ Scarica</button>` : ''}
+      <button class="a-del" onclick="removeAttach('${context}',${i})" title="Rimuovi">✕</button>
+    </div>`).join('');
+}
+
+function fileSelected(event, context) {
+  const files = Array.from(event.target.files);
+  readFilesIntoList(files, context);
+  event.target.value = '';
+}
+function fileDragOver(event, dropId) {
+  event.preventDefault();
+  document.getElementById(dropId).classList.add('drag-over');
+}
+function fileDragLeave(dropId) {
+  document.getElementById(dropId).classList.remove('drag-over');
+}
+function fileDrop(event, context) {
+  event.preventDefault();
+  const dropId = context==='insert' ? 'i-file-drop' : 'e-file-drop';
+  document.getElementById(dropId).classList.remove('drag-over');
+  readFilesIntoList(Array.from(event.dataTransfer.files), context);
+}
+
+function readFilesIntoList(files, context) {
+  const arr = context==='insert' ? pendingInsertFiles : pendingEditFiles;
+  const listId = context==='insert' ? 'i-attach-list' : 'e-attach-list';
+  let loaded = 0;
+  files.forEach(file => {
+    const reader = new FileReader();
+    reader.onload = e => {
+      arr.push({name: file.name, size: file.size, type: file.type, data: e.target.result});
+      loaded++;
+      if (loaded === files.length) renderAttachList(listId, arr, context);
+    };
+    reader.readAsDataURL(file);
+  });
+}
+
+function removeAttach(context, idx) {
+  const arr = context==='insert' ? pendingInsertFiles : pendingEditFiles;
+  const listId = context==='insert' ? 'i-attach-list' : 'e-attach-list';
+  arr.splice(idx, 1);
+  renderAttachList(listId, arr, context);
+}
+
+function downloadAttachFromList(context, idx) {
+  const arr = context==='insert' ? pendingInsertFiles : pendingEditFiles;
+  downloadFile(arr[idx]);
+}
+
+function downloadAttach(record, filename) {
+  const f = (record['Allegati']||[]).find(a=>a.name===filename);
+  if (f) downloadFile(f);
+}
+
+function downloadFile(f) {
+  if (!f || !f.data) return;
+  const a = document.createElement('a');
+  a.href = f.data;
+  a.download = f.name;
+  a.click();
+}
+
+function loadData() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+    }
+  } catch(e) {}
+  return BASE_DATA.map(r => ({...r, 'Operatore': r['Operatore'] || ''}));
+}
+
+function saveData() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(ALL_DATA));
+    updateHeaderSubtitle();
+  } catch(e) {
+    alert('Errore nel salvataggio: ' + e.message);
+  }
+}
+
+function updateHeaderSubtitle() {
+  const el = document.getElementById('hdr-subtitle');
+  const now = new Date();
+  const fmt = now.toLocaleDateString('it-IT') + ' ' + now.toLocaleTimeString('it-IT', {hour:'2-digit',minute:'2-digit'});
+  el.textContent = `Database live • Ultimo salvataggio: ${fmt} • ${ALL_DATA.length} record`;
+}
+
+// All data including newly inserted records
+let ALL_DATA = loadData();
+let filtered = [...ALL_DATA];
+let sortCol = -1, sortAsc = true;
+let currentPage = 1;
+const PS = 25;
+let editIdx = -1; // index in ALL_DATA of record being edited
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-'+tab).classList.add('active');
+  event.target.classList.add('active');
+  if (tab === 'manage') renderManageStats();
+  if (tab === 'stats') renderAllCharts();
+}
+
+function parseDate(s) {
+  if (!s) return null;
+  const p = s.split('-');
+  if (p.length < 3) return null;
+  return new Date(`${p[2]}-${p[1]}-${p[0]}`);
+}
+
+function applyFilters() {
+  const nome = document.getElementById('f-nome').value.toLowerCase().trim();
+  const tipo = document.getElementById('f-tipo').value;
+  const stato = document.getElementById('f-stato').value;
+  const da = document.getElementById('f-da').value.trim();
+  const a  = document.getElementById('f-a').value.trim();
+  const cf = document.getElementById('f-cf').value.toLowerCase().trim();
+  const op = document.getElementById('f-op').value.toLowerCase().trim();
+
+  filtered = ALL_DATA.filter(r => {
+    const fn = (r['Cognome']+' '+r['Nome']).toLowerCase();
+    if (nome && !fn.includes(nome)) return false;
+    if (tipo && r['Tipologia pratica'] !== tipo) return false;
+    if (stato && r['Stato pratica'] !== stato) return false;
+    if (cf && !(r['Codice fiscale']||'').toLowerCase().includes(cf)) return false;
+    if (op === '__nessuno__') { if ((r['Operatore']||'').trim()) return false; }
+    else if (op && (r['Operatore']||'').toLowerCase().trim() !== op) return false;
+    if (da) { const d=parseDate(r['Data di adesione']); const f=parseDate(da); if(d&&f&&d<f) return false; }
+    if (a)  { const d=parseDate(r['Data di adesione']); const t=parseDate(a);  if(d&&t&&d>t) return false; }
+    return true;
+  });
+  if (sortCol >= 0) doSort(sortCol, false);
+  currentPage = 1;
+  renderTable();
+  renderStats();
+}
+
+function resetFilters() {
+  ['f-nome','f-tipo','f-stato','f-da','f-a','f-cf','f-op'].forEach(id => {
+    const el = document.getElementById(id);
+    el.value = '';
+  });
+  filtered = [...ALL_DATA];
+  currentPage = 1;
+  renderTable();
+  renderStats();
+}
+
+const COLS = ['Cognome','Nome','Codice fiscale','Data di nascita','Indirizzo completo',
+              'Data di adesione','Tipologia pratica','Stato pratica','Operatore'];
+
+function sortT(col) {
+  if (sortCol === col) sortAsc = !sortAsc; else { sortCol = col; sortAsc = true; }
+  doSort(col, true); renderTable();
+}
+function doSort(col) {
+  const k = COLS[col];
+  filtered.sort((a, b) => {
+    const va = (a[k]||'').toString().toLowerCase();
+    const vb = (b[k]||'').toString().toLowerCase();
+    return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+  });
+}
+
+function bStato(s) {
+  const m={'Approvata':'b-app','Sospesa':'b-sos','Rifiutata':'b-rif','Da Caricare':'b-car','In Attesa':'b-att'};
+  return `<span class="badge ${m[s]||''}">${s}</span>`;
+}
+function bTipo(t) {
+  const m={'Nuova Delega':'b-nuova','Variazione':'b-var'};
+  return `<span class="badge ${m[t]||''}">${t}</span>`;
+}
+
+function renderTable() {
+  const tbody = document.getElementById('tbody');
+  const noRes = document.getElementById('no-res');
+  const total = filtered.length;
+  const start = (currentPage-1)*PS;
+  const page  = filtered.slice(start, start+PS);
+  if (total === 0) { tbody.innerHTML=''; noRes.style.display='block'; document.getElementById('pager').innerHTML=''; return; }
+  noRes.style.display='none';
+  tbody.innerHTML = page.map((r,i) => `
+    <tr>
+      <td onclick="openCard(${start+i})" style="cursor:pointer"><strong>${r['Cognome']}</strong></td>
+      <td onclick="openCard(${start+i})" style="cursor:pointer">${r['Nome']}</td>
+      <td style="font-family:monospace;font-size:.76rem">${r['Codice fiscale']||'—'}</td>
+      <td>${r['Data di nascita']}</td>
+      <td style="max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+          title="${r['Indirizzo completo']}">${r['Indirizzo completo']||'—'}</td>
+      <td>${r['Data di adesione']}</td>
+      <td style="white-space:nowrap;font-size:.76rem;color:#555">${(r['Data presentazione']||'—').split(' ')[0]||'—'}</td>
+      <td>${bTipo(r['Tipologia pratica'])}</td>
+      <td>${bStato(r['Stato pratica'])}</td>
+      <td class="td-op">${r['Operatore']||'—'}</td>
+      <td style="text-align:center">
+        ${(r['Allegati']&&r['Allegati'].length>0)
+          ? `<span class="attach-badge">📎 ${r['Allegati'].length}</span>`
+          : `<span style="color:#ccc;font-size:.75rem">—</span>`}
+      </td>
+      <td style="text-align:center;white-space:nowrap">
+        <button onclick="openEdit(${start+i})" title="Modifica" style="border:none;background:#FFF3E0;color:var(--gold);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem;margin-right:3px">✏️</button>
+        <button onclick="deleteRecord(${start+i})" title="Elimina" style="border:none;background:#FFEBEE;color:var(--dred);border-radius:5px;padding:3px 7px;cursor:pointer;font-size:.8rem">🗑️</button>
+      </td>
+    </tr>`).join('');
+  renderPager(total);
+}
+
+function renderPager(total) {
+  const pages = Math.ceil(total/PS);
+  const pager = document.getElementById('pager');
+  if (pages <= 1) { pager.innerHTML=''; return; }
+  let html = `<span class="pager-info">${total} record — Pag. ${currentPage}/${pages}</span>`;
+  html += `<button onclick="goPage(1)" ${currentPage===1?'disabled':''}>«</button>`;
+  html += `<button onclick="goPage(${currentPage-1})" ${currentPage===1?'disabled':''}>‹</button>`;
+  for (let p=Math.max(1,currentPage-2); p<=Math.min(pages,currentPage+2); p++)
+    html += `<button class="${p===currentPage?'active':''}" onclick="goPage(${p})">${p}</button>`;
+  html += `<button onclick="goPage(${currentPage+1})" ${currentPage===pages?'disabled':''}>›</button>`;
+  html += `<button onclick="goPage(${pages})" ${currentPage===pages?'disabled':''}>»</button>`;
+  pager.innerHTML = html;
+}
+function goPage(p) { currentPage=p; renderTable(); window.scrollTo(0,0); }
+
+function renderStats() {
+  const tot=filtered.length;
+  const app=filtered.filter(r=>r['Stato pratica']==='Approvata').length;
+  const sos=filtered.filter(r=>r['Stato pratica']==='Sospesa').length;
+  const rif=filtered.filter(r=>r['Stato pratica']==='Rifiutata').length;
+  const car=filtered.filter(r=>r['Stato pratica']==='Da Caricare').length;
+  const att=filtered.filter(r=>r['Stato pratica']==='In Attesa').length;
+  const nuova=filtered.filter(r=>r['Tipologia pratica']==='Nuova Delega').length;
+  const varr=filtered.filter(r=>r['Tipologia pratica']==='Variazione').length;
+  const withOp=filtered.filter(r=>r['Operatore']).length;
+  document.getElementById('stats-bar').innerHTML = `
+    <div class="pill"><div class="dot d-all"></div>Totale: <strong>${tot}</strong></div>
+    <div class="pill"><div class="dot d-app"></div>Approvate: <strong>${app}</strong></div>
+    <div class="pill"><div class="dot d-sos"></div>Sospese: <strong>${sos}</strong></div>
+    <div class="pill"><div class="dot d-rif"></div>Rifiutate: <strong>${rif}</strong></div>
+    <div class="pill"><div class="dot d-car"></div>Da Caricare: <strong>${car}</strong></div>
+    <div class="pill"><div class="dot d-att"></div>In Attesa: <strong>${att}</strong></div>
+    <div class="pill"><div class="dot d-nuova"></div>Nuove Deleghe: <strong>${nuova}</strong></div>
+    <div class="pill"><div class="dot d-var"></div>Variazioni: <strong>${varr}</strong></div>
+    <div class="pill"><div class="dot d-gold"></div>Con Operatore: <strong>${withOp}</strong></div>`;
+}
+
+function openCard(idx) {
+  const r = filtered[idx];
+  document.getElementById('card-title').textContent = `${r['Cognome']} ${r['Nome']}`;
+  document.getElementById('card-body').innerHTML = `
+    <div class="field"><label>Cognome</label><span>${r['Cognome']}</span></div>
+    <div class="field"><label>Nome</label><span>${r['Nome']}</span></div>
+    <div class="field"><label>Data di nascita</label><span>${r['Data di nascita']}</span></div>
+    <div class="field"><label>Comune di nascita</label><span>${r['Comune di nascita']||'—'}</span></div>
+    <div class="field full"><label>Codice Fiscale</label><span style="font-family:monospace">${r['Codice fiscale']||'Non disponibile'}</span></div>
+    <div class="field full"><label>Indirizzo</label><span>${r['Indirizzo completo']||'—'}</span></div>
+    <div class="field"><label>Data di adesione</label><span>${r['Data di adesione']}</span></div>
+    <div class="field"><label>Data presentazione</label><span>${r['Data presentazione']}</span></div>
+    <div class="field"><label>Tipologia pratica</label><span>${r['Tipologia pratica']}</span></div>
+    <div class="field"><label>Stato pratica</label><span>${r['Stato pratica']}</span></div>
+    <div class="field full"><label>👤 Operatore</label><span class="op-val">${r['Operatore']||'Non specificato'}</span></div>
+    ${(r['Allegati']&&r['Allegati'].length>0) ? `
+    <div class="field full"><label>📎 Allegati (${r['Allegati'].length})</label>
+      <div class="attach-list">${r['Allegati'].map((a,i)=>`
+        <div class="attach-item">
+          <span class="a-icon">${fileIcon(a.name)}</span>
+          <span class="a-name" title="${a.name}">${a.name}</span>
+          <span class="a-size">${formatSize(a.size)}</span>
+          <button class="a-dl" onclick="downloadAttach(filtered[${idx}],'${a.name}')">⬇ Scarica</button>
+        </div>`).join('')}
+      </div>
+    </div>` : `<div class="field full"><label>📎 Allegati</label><span style="color:#aaa;font-style:italic">Nessun allegato</span></div>`}`;
+  document.getElementById('overlay').classList.add('active');
+}
+function closeCard(e) {
+  if (!e || e.target===document.getElementById('overlay'))
+    document.getElementById('overlay').classList.remove('active');
+}
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeCard(); });
+
+// ── INSERIMENTO ───────────────────────────────────────────────────────
+function insertRecord() {
+  const msg = document.getElementById('form-msg');
+  const nome = document.getElementById('i-nome').value.trim();
+  const cognome = document.getElementById('i-cognome').value.trim();
+  const nascita = document.getElementById('i-nascita').value.trim();
+  const adesione = document.getElementById('i-adesione').value.trim();
+  const tipo = document.getElementById('i-tipo').value;
+  const stato = document.getElementById('i-stato').value;
+  const operatore = document.getElementById('i-operatore').value.trim();
+
+  // Validation
+  const errors = [];
+  if (!nome) errors.push('Nome');
+  if (!cognome) errors.push('Cognome');
+  if (!nascita) errors.push('Data di nascita');
+  if (!adesione) errors.push('Data di adesione');
+  if (!tipo) errors.push('Tipologia pratica');
+  if (!stato) errors.push('Stato pratica');
+  if (!operatore) errors.push('Operatore');
+
+  if (errors.length > 0) {
+    msg.textContent = '⚠️ Campi obbligatori mancanti: ' + errors.join(', ');
+    msg.className = 'msg error'; msg.style.display = 'block';
+    return;
+  }
+
+  const newRecord = {
+    'Nome': nome.toUpperCase(),
+    'Cognome': cognome.toUpperCase(),
+    'Data di nascita': nascita,
+    'Comune di nascita': document.getElementById('i-comune').value.trim().toUpperCase(),
+    'Codice fiscale': document.getElementById('i-cf').value.trim().toUpperCase(),
+    'Indirizzo completo': document.getElementById('i-indirizzo').value.trim().toUpperCase(),
+    'Data di adesione': adesione,
+    'Data presentazione': document.getElementById('i-presentazione').value.trim(),
+    'Tipologia pratica': tipo,
+    'Stato pratica': stato,
+    'Operatore': operatore,
+    'Allegati': pendingInsertFiles.map(f=>({name:f.name,size:f.size,data:f.data,type:f.type}))
+  };
+
+  ALL_DATA.push(newRecord);
+  filtered = [...ALL_DATA];
+  if (sortCol >= 0) doSort(sortCol, false);
+  renderTable();
+  renderStats();
+  saveData();
+
+  msg.textContent = `✅ Record aggiunto con successo: ${cognome.toUpperCase()} ${nome.toUpperCase()} (operatore: ${operatore})`;
+  msg.className = 'msg success'; msg.style.display = 'block';
+  clearForm(true);
+  setTimeout(() => msg.style.display='none', 5000);
+}
+
+function clearForm(keepMsg=false) {
+  ['i-nome','i-cognome','i-nascita','i-comune','i-cf','i-indirizzo',
+   'i-adesione','i-presentazione','i-tipo','i-stato','i-operatore'].forEach(id => {
+    const el = document.getElementById(id);
+    el.value = el.tagName==='SELECT' ? '' : '';
+  });
+  pendingInsertFiles = [];
+  renderAttachList('i-attach-list', pendingInsertFiles, 'insert');
+  if (!keepMsg) { const m=document.getElementById('form-msg'); m.style.display='none'; }
+}
+
+function exportCSV() {
+  const headers = ['Nome','Cognome','Data di nascita','Comune di nascita','Codice fiscale',
+    'Indirizzo completo','Data di adesione','Data presentazione','Tipologia pratica','Stato pratica','Operatore'];
+  const rows = ALL_DATA.map(r => headers.map(h => `"${(r[h]||'').replace(/"/g,'""')}"`).join(','));
+  const csv = [headers.join(','), ...rows].join('\n');
+  const blob = new Blob(['\uFEFF'+csv], {type:'text/csv;charset=utf-8'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pratiche_FILCA_VDA_export.csv';
+  a.click();
+}
+
+function exportJSON() {
+  const blob = new Blob([JSON.stringify(ALL_DATA, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'pratiche_FILCA_VDA_backup.json';
+  a.click();
+}
+
+// ── IMPORTA CSV / XLSX ──────────────────────────────────────────────────────
+let _pendingImportRows = [];
+
+// Mappatura flessibile dei nomi colonna
+function normalizeColName(s) {
+  return s.toLowerCase().trim()
+    .replace(/[àáâ]/g,'a').replace(/[èéê]/g,'e')
+    .replace(/[ìí]/g,'i').replace(/[òó]/g,'o')
+    .replace(/[ùú]/g,'u')
+    .replace(/[\s_\-\.]+/g,'');
+}
+
+const COL_MAP = {
+  cognome:        ['cognome','surname','lastname','familyname'],
+  nome:           ['nome','name','firstname','givenname'],
+  cf:             ['codicefiscale','cf','taxcode','fiscalcode','codice'],
+  nascita:        ['datadinascita','datanascita','dob','dateofbirth','nascita','datanascit'],
+  comune:         ['comunenascita','comunedinasc','birthplace','luogonascita','comune'],
+  indirizzo:      ['indirizzo','indirizzocomp','address','residenza','domicilio'],
+  dataades:       ['datadiadesione','dataadesione','dataades','joindate'],
+  tipologia:      ['tipologiaprat','tipologia','tipo','type'],
+  stato:          ['scinfqestraipratcstatopratica','statopratic','stato','status','cstatopratica'],
+  operatore:      ['operatore','operator','op'],
+};
+
+function matchColumn(headers) {
+  const result = {};
+  const used = new Set(); // ogni colonna del file usata al massimo una volta
+  const normHeaders = headers.map(h => ({orig: h, norm: normalizeColName(h)}));
+
+  // Passa 1: corrispondenza ESATTA (header normalizzato === candidato)
+  for (const [field, candidates] of Object.entries(COL_MAP)) {
+    for (const nh of normHeaders) {
+      if (used.has(nh.orig)) continue;
+      if (candidates.some(c => nh.norm === c)) {
+        result[field] = nh.orig;
+        used.add(nh.orig);
+        break;
+      }
+    }
+  }
+
+  // Passa 2: corrispondenza PARZIALE solo per i campi ancora non trovati
+  for (const [field, candidates] of Object.entries(COL_MAP)) {
+    if (result[field]) continue;
+    for (const nh of normHeaders) {
+      if (used.has(nh.orig)) continue;
+      if (candidates.some(c => nh.norm.startsWith(c) || c.startsWith(nh.norm))) {
+        result[field] = nh.orig;
+        used.add(nh.orig);
+        break;
+      }
+    }
+  }
+
+  return result;
+}
+
+function makeKey(r) {
+  // Chiave principale: CF normalizzato (se non vuoto)
+  const cf = (r['Codice fiscale'] || '').trim().toUpperCase();
+  if (cf && cf !== '—') return 'CF:' + cf;
+  // Fallback: cognome+nome+data nascita
+  const cog = (r['Cognome'] || '').trim().toUpperCase();
+  const nom = (r['Nome'] || '').trim().toUpperCase();
+  const dn  = (r['Data di nascita'] || '').trim();
+  return `NOM:${cog}|${nom}|${dn}`;
+}
+
+function buildExistingKeys() {
+  const keys = new Set();
+  for (const r of ALL_DATA) keys.add(makeKey(r));
+  return keys;
+}
+
+function parseCSVText(text) {
+  // Gestisce ; e , come separatori, virgolette
+  const lines = text.split(/\r?\n/).filter(l => l.trim());
+  if (!lines.length) return [];
+  const sep = lines[0].includes(';') ? ';' : ',';
+  function splitLine(line) {
+    const cols = []; let cur = ''; let inQ = false;
+    for (let i = 0; i < line.length; i++) {
+      const c = line[i];
+      if (c === '"') { inQ = !inQ; }
+      else if (c === sep && !inQ) { cols.push(cur.trim()); cur = ''; }
+      else cur += c;
+    }
+    cols.push(cur.trim());
+    return cols;
+  }
+  const headers = splitLine(lines[0]);
+  const rows = [];
+  for (let i = 1; i < lines.length; i++) {
+    const vals = splitLine(lines[i]);
+    if (vals.every(v => !v)) continue;
+    const obj = {};
+    headers.forEach((h, idx) => obj[h] = (vals[idx] || '').trim());
+    rows.push(obj);
+  }
+  return rows;
+}
+
+function normalizeImportRow(rawRow, colMap) {
+  const g = (field) => {
+    const col = colMap[field];
+    return col ? (rawRow[col] || '').trim() : '';
+  };
+  return {
+    'Cognome':            g('cognome').toUpperCase() || '—',
+    'Nome':               g('nome').toUpperCase() || '—',
+    'Codice fiscale':     g('cf').toUpperCase(),
+    'Data di nascita':    g('nascita'),
+    'Comune di nascita':  g('comune'),
+    'Indirizzo completo': g('indirizzo'),
+    'Data di adesione':   g('dataades'),
+    'Data presentazione': new Date().toLocaleString('it-IT').replace(',', ''),
+    'Tipologia pratica':  g('tipologia') || 'Nuova Delega',
+    'Stato pratica':      g('stato') || 'Da Caricare',
+    'Operatore':          g('operatore') || '',
+  };
+}
+
+function processImportRows(rawRows) {
+  if (!rawRows.length) { alert('Il file non contiene righe di dati.'); return; }
+  const headers = Object.keys(rawRows[0]);
+  const colMap = matchColumn(headers);
+  if (!colMap.cognome && !colMap.nome) {
+    alert('Impossibile trovare le colonne Cognome/Nome nel file.\nVerifica che l\'intestazione sia presente nella prima riga.');
+    return;
+  }
+  const existingKeys = buildExistingKeys();
+  const newRows = [], skipped = [];
+  for (const raw of rawRows) {
+    const norm = normalizeImportRow(raw, colMap);
+    const key  = makeKey(norm);
+    if (existingKeys.has(key)) { skipped.push(norm); }
+    else { newRows.push(norm); existingKeys.add(key); } // add to avoid intra-file dupes
+  }
+
+  _pendingImportRows = newRows;
+
+  const preview = document.getElementById('import-preview');
+  const summary = document.getElementById('import-summary');
+  const listEl  = document.getElementById('import-new-list');
+
+  if (!newRows.length) {
+    summary.style.cssText = 'background:#FFF8E1;border:1.5px solid #C8860A;color:#a06a00;padding:10px 14px;border-radius:7px;margin-bottom:10px;font-size:.85rem;font-weight:600';
+    summary.innerHTML = `⚠️ Nessun nominativo nuovo trovato — tutti i ${skipped.length} record del file sono già presenti nel database.`;
+    listEl.innerHTML = '';
+    document.getElementById('btn-confirm-import').style.display = 'none';
+  } else {
+    summary.style.cssText = 'background:#E8F5E9;border:1.5px solid #1A5C38;color:#1A5C38;padding:10px 14px;border-radius:7px;margin-bottom:10px;font-size:.85rem;font-weight:600';
+    summary.innerHTML = `✅ Trovati <strong>${newRows.length} nuovi nominativi</strong> da importare &nbsp;•&nbsp; <span style="color:#a06a00">${skipped.length} già presenti (saltati)</span>`;
+    document.getElementById('btn-confirm-import').style.display = '';
+    // Tabella anteprima
+    let tbl = `<table style="width:100%;border-collapse:collapse;font-size:.78rem">
+      <thead><tr style="background:#1565C0;color:#fff">
+        <th style="padding:6px 9px;text-align:left">Cognome</th>
+        <th style="padding:6px 9px;text-align:left">Nome</th>
+        <th style="padding:6px 9px;text-align:left">Cod. Fiscale</th>
+        <th style="padding:6px 9px;text-align:left">Data Nasc.</th>
+        <th style="padding:6px 9px;text-align:left">Tipologia</th>
+        <th style="padding:6px 9px;text-align:left">Stato</th>
+      </tr></thead><tbody>`;
+    newRows.forEach((r, i) => {
+      tbl += `<tr style="background:${i%2?'#f8f9fa':'#fff'}">
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6"><strong>${r['Cognome']}</strong></td>
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6">${r['Nome']}</td>
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6;font-family:monospace;font-size:.72rem">${r['Codice fiscale'] || '—'}</td>
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6">${r['Data di nascita'] || '—'}</td>
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6">${r['Tipologia pratica']}</td>
+        <td style="padding:5px 9px;border-bottom:1px solid #dee2e6">${r['Stato pratica']}</td>
+      </tr>`;
+    });
+    tbl += '</tbody></table>';
+    listEl.innerHTML = tbl;
+  }
+  preview.style.display = 'block';
+}
+
+function importCSVorXLSX(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  document.getElementById('import-file-name').textContent = file.name;
+  document.getElementById('import-preview').style.display = 'none';
+
+  const ext = file.name.split('.').pop().toLowerCase();
+
+  if (ext === 'csv' || ext === 'txt') {
+    const reader = new FileReader();
+    reader.onload = e => {
+      let text = e.target.result;
+      // Rimuovi BOM se presente
+      if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+      processImportRows(parseCSVText(text));
+    };
+    reader.readAsText(file, 'UTF-8');
+  } else if (ext === 'xlsx' || ext === 'xls') {
+    // XLSX tramite SheetJS caricato da CDN
+    if (typeof XLSX === 'undefined') {
+      const script = document.createElement('script');
+      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+      script.onload = () => readXLSX(file);
+      script.onerror = () => alert('Impossibile caricare la libreria per leggere i file Excel.\nConvertire il file in CSV e riprovare.');
+      document.head.appendChild(script);
+    } else {
+      readXLSX(file);
+    }
+  } else {
+    alert('Formato non supportato. Usa un file .csv o .xlsx');
+  }
+  event.target.value = '';
+}
+
+function readXLSX(file) {
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const wb = XLSX.read(e.target.result, {type:'array'});
+      const ws = wb.Sheets[wb.SheetNames[0]];
+      const rawRows = XLSX.utils.sheet_to_json(ws, {defval:''});
+      processImportRows(rawRows);
+    } catch(err) {
+      alert('Errore lettura file Excel: ' + err.message);
+    }
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+function confirmImportCSV() {
+  if (!_pendingImportRows.length) return;
+  ALL_DATA = ALL_DATA.concat(_pendingImportRows);
+  filtered = [...ALL_DATA];
+  renderTable(); renderStats(); saveData(); renderManageStats();
+  document.getElementById('import-preview').style.display = 'none';
+  document.getElementById('import-file-name').textContent = 'Nessun file selezionato';
+  const n = _pendingImportRows.length;
+  _pendingImportRows = [];
+  alert(`✅ Importati ${n} nuovi record con successo!`);
+}
+
+function cancelImportCSV() {
+  _pendingImportRows = [];
+  document.getElementById('import-preview').style.display = 'none';
+  document.getElementById('import-file-name').textContent = 'Nessun file selezionato';
+}
+
+function importJSON(event) {
+  const file = event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const data = JSON.parse(e.target.result);
+      if (!Array.isArray(data)) throw new Error('Formato non valido');
+      if (!confirm(`Importare ${data.length} record? I dati attuali verranno sostituiti.`)) return;
+      ALL_DATA = data;
+      filtered = [...ALL_DATA];
+      renderTable(); renderStats(); saveData();
+      renderManageStats();
+      alert(`✅ Importati ${data.length} record con successo.`);
+    } catch(err) { alert('Errore importazione: ' + err.message); }
+  };
+  reader.readAsText(file);
+  event.target.value = '';
+}
+
+function confirmReset() {
+  if (!confirm('Sei sicuro? Tutte le modifiche verranno perse e verranno ripristinati i dati originali del file.')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  ALL_DATA = BASE_DATA.map(r => ({...r, 'Operatore': r['Operatore'] || ''}));
+  filtered = [...ALL_DATA];
+  renderTable(); renderStats(); saveData();
+  renderManageStats();
+  alert('✅ Dati originali ripristinati.');
+}
+
+function confirmDeleteAll() {
+  const n = ALL_DATA.length;
+  if (n === 0) { alert('Il database è già vuoto.'); return; }
+  if (!confirm(`⚠️ ATTENZIONE!\n\nStai per eliminare TUTTI i ${n} record dal database.\nQuesta operazione è irreversibile.\n\nConfermi?`)) return;
+  if (!confirm(`Ultima conferma: eliminare definitivamente tutti i ${n} record?`)) return;
+  ALL_DATA = [];
+  filtered = [];
+  renderTable(); renderStats(); saveData();
+  renderManageStats();
+  alert('✅ Tutti i record sono stati eliminati. Il database è ora vuoto.');
+}
+
+function renderManageStats() {
+  const el = document.getElementById('manage-stats');
+  if (!el) return;
+  const saved = localStorage.getItem(STORAGE_KEY);
+  const savedCount = saved ? JSON.parse(saved).length : 0;
+  el.innerHTML = `<strong>Stato database:</strong> ${ALL_DATA.length} record totali in memoria — 
+    ${savedCount} record salvati nel browser`;
+}
+
+// ── ELIMINA ───────────────────────────────────────────────────────────
+function deleteRecord(filteredIdx) {
+  const r = filtered[filteredIdx];
+  if (!confirm(`Eliminare il record di ${r['Cognome']} ${r['Nome']}?`)) return;
+  // Find in ALL_DATA by reference or matching key fields
+  const idx = ALL_DATA.findIndex(x =>
+    x['Cognome'] === r['Cognome'] && x['Nome'] === r['Nome'] &&
+    x['Data di nascita'] === r['Data di nascita'] &&
+    x['Data presentazione'] === r['Data presentazione']
+  );
+  if (idx >= 0) ALL_DATA.splice(idx, 1);
+  applyFilters();
+  saveData();
+}
+
+// ── MODIFICA ──────────────────────────────────────────────────────────
+function openEdit(filteredIdx) {
+  const r = filtered[filteredIdx];
+  // find real index in ALL_DATA
+  editIdx = ALL_DATA.findIndex(x =>
+    x['Cognome'] === r['Cognome'] && x['Nome'] === r['Nome'] &&
+    x['Data di nascita'] === r['Data di nascita'] &&
+    x['Data presentazione'] === r['Data presentazione']
+  );
+  document.getElementById('edit-title').textContent = `✏️ Modifica: ${r['Cognome']} ${r['Nome']}`;
+  document.getElementById('edit-body').innerHTML = `
+    <div class="form-group"><label>Nome</label>
+      <input id="e-nome" value="${r['Nome']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Cognome</label>
+      <input id="e-cognome" value="${r['Cognome']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Data di nascita</label>
+      <input id="e-nascita" value="${r['Data di nascita']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Comune di nascita</label>
+      <input id="e-comune" value="${r['Comune di nascita']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Codice fiscale</label>
+      <input id="e-cf" value="${r['Codice fiscale']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0;text-transform:uppercase"></div>
+    <div class="form-group"><label>Data di adesione</label>
+      <input id="e-adesione" value="${r['Data di adesione']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group" style="grid-column:1/-1"><label>Indirizzo completo</label>
+      <input id="e-indirizzo" value="${r['Indirizzo completo']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Data di adesione</label>
+      <input id="e-adesione" value="${r['Data di adesione']||''}" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>📅 Data presentazione delega</label>
+      <input id="e-presentazione" value="${(r['Data presentazione']||'').split(' ')[0]||''}" placeholder="GG-MM-AAAA" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0"></div>
+    <div class="form-group"><label>Tipologia pratica</label>
+      <select id="e-tipo" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0">
+        <option ${r['Tipologia pratica']==='Nuova Delega'?'selected':''}>Nuova Delega</option>
+        <option ${r['Tipologia pratica']==='Variazione'?'selected':''}>Variazione</option>
+      </select></div>
+    <div class="form-group"><label>Stato pratica</label>
+      <select id="e-stato" style="border:2px solid var(--mid);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:#FFF3E0">
+        <option ${r['Stato pratica']==='Approvata'?'selected':''}>Approvata</option>
+        <option ${r['Stato pratica']==='Sospesa'?'selected':''}>Sospesa</option>
+        <option ${r['Stato pratica']==='Rifiutata'?'selected':''}>Rifiutata</option>
+        <option ${r['Stato pratica']==='Da Caricare'?'selected':''}>Da Caricare</option>
+        <option ${r['Stato pratica']==='In Attesa'?'selected':''}>In Attesa</option>
+      </select></div>
+    <div class="form-group" style="grid-column:1/-1"><label>👤 Operatore</label>
+      <select id="e-operatore" class="op-field" style="border:2px solid var(--gold);border-radius:7px;padding:8px 12px;font-size:.88rem;outline:none;background:var(--lgold)">
+        <option value="">— Nessuno —</option>
+        <option value="Nessun operatore" ${r['Operatore']==='Nessun operatore'?'selected':''}>— Nessun operatore —</option>
+        <option ${r['Operatore']==='LOTTA'?'selected':''}>LOTTA</option>
+        <option ${r['Operatore']==='DE GATTIS'?'selected':''}>DE GATTIS</option>
+        <option ${r['Operatore']==='TRAMONTI'?'selected':''}>TRAMONTI</option>
+        <option ${r['Operatore']==='SHURBI'?'selected':''}>SHURBI</option>
+      </select></div>
+    <div class="form-group" style="grid-column:1/-1"><label>📎 Allegati</label>
+      <div class="file-drop" id="e-file-drop" ondragover="fileDragOver(event,'e-file-drop')" ondragleave="fileDragLeave('e-file-drop')" ondrop="fileDrop(event,'edit')">
+        <input type="file" id="e-allegati" multiple accept="*/*" onchange="fileSelected(event,'edit')">
+        📎 Aggiungi nuovi file (i precedenti vengono mantenuti)
+      </div>
+      <div class="attach-list" id="e-attach-list"></div>
+    </div>
+  `;
+  document.getElementById('edit-overlay').classList.add('active');
+  // Render existing attachments
+  pendingEditFiles = r['Allegati'] ? r['Allegati'].map(a=>({...a})) : [];
+  renderAttachList('e-attach-list', pendingEditFiles, 'edit');
+}
+
+function saveEdit() {
+  if (editIdx < 0) return;
+  ALL_DATA[editIdx] = {
+    ...ALL_DATA[editIdx],
+    'Nome': document.getElementById('e-nome').value.trim().toUpperCase(),
+    'Cognome': document.getElementById('e-cognome').value.trim().toUpperCase(),
+    'Data di nascita': document.getElementById('e-nascita').value.trim(),
+    'Comune di nascita': document.getElementById('e-comune').value.trim().toUpperCase(),
+    'Codice fiscale': document.getElementById('e-cf').value.trim().toUpperCase(),
+    'Data di adesione': document.getElementById('e-adesione').value.trim(),
+    'Indirizzo completo': document.getElementById('e-indirizzo').value.trim().toUpperCase(),
+    'Data presentazione': document.getElementById('e-presentazione').value.trim(),
+    'Tipologia pratica': document.getElementById('e-tipo').value,
+    'Stato pratica': document.getElementById('e-stato').value,
+    'Operatore': document.getElementById('e-operatore').value.trim(),
+    'Allegati': pendingEditFiles.map(f=>({name:f.name,size:f.size,data:f.data,type:f.type})),
+  };
+  closeEditOverlay();
+  applyFilters();
+  saveData();
+}
+
+function closeEditOverlay(e) {
+  if (!e || e.target === document.getElementById('edit-overlay'))
+    document.getElementById('edit-overlay').classList.remove('active');
+}
+
+function exportExcelNote() { exportCSV(); }
+
+// ── STATISTICHE / GRAFICI ─────────────────────────────────────────────
+
+const STATI_COLORS = {
+  'Approvata':   '#1A5C38',
+  'Sospesa':     '#E65100',
+  'Rifiutata':   '#8B0000',
+  'Da Caricare': '#0D47A1',
+  'In Attesa':   '#6A1B9A',
+};
+const STATI_ALL = ['Approvata','Sospesa','Rifiutata','Da Caricare','In Attesa'];
+const MESI_IT = ['Gen','Feb','Mar','Apr','Mag','Giu','Lug','Ago','Set','Ott','Nov','Dic'];
+
+function renderAllCharts() {
+  const data = ALL_DATA;
+  document.getElementById('stats-total-label').textContent = data.length + ' record totali';
+
+  renderKPI(data);
+  renderPieStati(data);
+  renderBarTipo(data);
+  renderLineMesi(data);
+  renderBarOperatori(data);
+}
+
+function renderKPI(data) {
+  const kpiEl = document.getElementById('kpi-row');
+  const tot = data.length;
+  const kpis = STATI_ALL.map(s => ({
+    label: s, val: data.filter(r => r['Stato pratica'] === s).length, color: STATI_COLORS[s]
+  }));
+  kpis.unshift({label: 'Totale', val: tot, color: '#C0272D'});
+  kpiEl.innerHTML = kpis.map(k => `
+    <div style="background:#fff;border-radius:10px;padding:12px 18px;
+      box-shadow:0 2px 8px rgba(0,0,0,.09);border-top:3px solid ${k.color};min-width:110px;text-align:center">
+      <div style="font-size:1.5rem;font-weight:800;color:${k.color}">${k.val}</div>
+      <div style="font-size:.72rem;font-weight:600;color:#777;margin-top:2px">${k.label}</div>
+    </div>`).join('');
+}
+
+// ── TORTA STATI ───────────────────────────────────────────────────────
+function renderPieStati(data) {
+  const canvas = document.getElementById('chart-stati');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth || 380;
+  canvas.width = W; canvas.height = 220;
+  ctx.clearRect(0, 0, W, 220);
+
+  const counts = {};
+  STATI_ALL.forEach(s => counts[s] = 0);
+  data.forEach(r => { if (counts[r['Stato pratica']] !== undefined) counts[r['Stato pratica']]++; });
+
+  const entries = STATI_ALL.filter(s => counts[s] > 0).map(s => ({label:s, val:counts[s], color:STATI_COLORS[s]}));
+  const total = entries.reduce((a,b) => a+b.val, 0);
+  if (!total) return;
+
+  const cx = W/2 - 20, cy = 105, r = 85;
+  let angle = -Math.PI/2;
+  entries.forEach(e => {
+    const slice = (e.val/total) * Math.PI * 2;
+    ctx.beginPath();
+    ctx.moveTo(cx, cy);
+    ctx.arc(cx, cy, r, angle, angle+slice);
+    ctx.closePath();
+    ctx.fillStyle = e.color;
+    ctx.fill();
+    ctx.strokeStyle = '#fff';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    // label
+    if (e.val/total > 0.04) {
+      const mid = angle + slice/2;
+      const lx = cx + Math.cos(mid)*(r*0.65);
+      const ly = cy + Math.sin(mid)*(r*0.65);
+      ctx.fillStyle = '#fff';
+      ctx.font = 'bold 12px Segoe UI';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(e.val, lx, ly);
+    }
+    angle += slice;
+  });
+
+  // legenda
+  document.getElementById('legend-stati').innerHTML = entries.map(e =>
+    `<span style="display:flex;align-items:center;gap:4px">
+      <span style="width:10px;height:10px;border-radius:3px;background:${e.color};display:inline-block"></span>
+      ${e.label} (${e.val})
+    </span>`).join('');
+}
+
+// ── BARRE TIPOLOGIE PER STATO ─────────────────────────────────────────
+function renderBarTipo(data) {
+  const canvas = document.getElementById('chart-tipo');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth || 380;
+  canvas.width = W; canvas.height = 220;
+  ctx.clearRect(0, 0, W, 220);
+
+  const tipi = ['Nuova Delega', 'Variazione'];
+  const tipiColors = {'Nuova Delega':'#1565C0','Variazione':'#6A1B9A'};
+  const stati = STATI_ALL.filter(s => ALL_DATA.some(r => r['Stato pratica']===s));
+
+  const barW = 28, gap = 8, groupGap = 24;
+  const groupW = tipi.length*(barW+gap) + groupGap;
+  const startX = 50;
+  const maxH = 170;
+
+  // counts
+  const maxVal = Math.max(1, ...stati.map(s =>
+    Math.max(...tipi.map(t => data.filter(r=>r['Stato pratica']===s && r['Tipologia pratica']===t).length))
+  ));
+
+  // Y axis
+  ctx.strokeStyle = '#e0e0e0'; ctx.lineWidth = 1;
+  [0,0.25,0.5,0.75,1].forEach(p => {
+    const y = 10 + maxH*(1-p);
+    ctx.beginPath(); ctx.moveTo(45,y); ctx.lineTo(W-10,y); ctx.stroke();
+    ctx.fillStyle='#aaa'; ctx.font='10px Segoe UI'; ctx.textAlign='right';
+    ctx.fillText(Math.round(maxVal*p), 42, y+4);
+  });
+
+  stati.forEach((s, gi) => {
+    const gx = startX + gi * groupW;
+    tipi.forEach((t, ti) => {
+      const cnt = data.filter(r=>r['Stato pratica']===s && r['Tipologia pratica']===t).length;
+      const bh = (cnt/maxVal)*maxH;
+      const bx = gx + ti*(barW+gap);
+      const by = 10 + maxH - bh;
+      ctx.fillStyle = tipiColors[t];
+      ctx.beginPath();
+      ctx.roundRect ? ctx.roundRect(bx, by, barW, bh, [4,4,0,0]) : ctx.rect(bx, by, barW, bh);
+      ctx.fill();
+      if (cnt > 0) {
+        ctx.fillStyle='#fff'; ctx.font='bold 10px Segoe UI'; ctx.textAlign='center';
+        ctx.fillText(cnt, bx+barW/2, by+13);
+      }
+    });
+    // group label
+    ctx.fillStyle='#555'; ctx.font='10px Segoe UI'; ctx.textAlign='center';
+    const labelX = gx + (tipi.length*(barW+gap)-gap)/2;
+    ctx.fillText(s, labelX, 10+maxH+16);
+  });
+
+  // legenda
+  tipi.forEach((t,i) => {
+    const lx = W - 140 + i*68;
+    ctx.fillStyle=tipiColors[t];
+    ctx.fillRect(lx, 5, 10, 10);
+    ctx.fillStyle='#555'; ctx.font='10px Segoe UI'; ctx.textAlign='left';
+    ctx.fillText(t.replace('Nuova ','N.'), lx+13, 15);
+  });
+}
+
+// ── ANDAMENTO MENSILE ─────────────────────────────────────────────────
+function renderLineMesi(data) {
+  const canvas = document.getElementById('chart-mesi');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth || 900;
+  canvas.width = W; canvas.height = 160;
+  ctx.clearRect(0, 0, W, 160);
+
+  // Collect year-months
+  const counts = {};
+  data.forEach(r => {
+    const d = r['Data di adesione'];
+    if (!d) return;
+    const p = d.split('-');
+    if (p.length < 3) return;
+    const key = `${p[2]}-${p[1].padStart(2,'0')}`;
+    counts[key] = (counts[key]||0) + 1;
+  });
+
+  const keys = Object.keys(counts).sort();
+  if (keys.length === 0) return;
+  const vals = keys.map(k => counts[k]);
+  const maxV = Math.max(...vals, 1);
+
+  const padL=50, padR=20, padT=15, padB=40;
+  const chartW = W - padL - padR;
+  const chartH = 160 - padT - padB;
+  const step = chartW / Math.max(keys.length-1, 1);
+
+  // Grid lines
+  ctx.strokeStyle='#f0f0f0'; ctx.lineWidth=1;
+  [0,0.25,0.5,0.75,1].forEach(p => {
+    const y = padT + chartH*(1-p);
+    ctx.beginPath(); ctx.moveTo(padL,y); ctx.lineTo(W-padR,y); ctx.stroke();
+    ctx.fillStyle='#aaa'; ctx.font='10px Segoe UI'; ctx.textAlign='right';
+    ctx.fillText(Math.round(maxV*p), padL-5, y+4);
+  });
+
+  // Area fill
+  ctx.beginPath();
+  keys.forEach((k,i) => {
+    const x = padL + i*step;
+    const y = padT + chartH*(1 - vals[i]/maxV);
+    i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.lineTo(padL+(keys.length-1)*step, padT+chartH);
+  ctx.lineTo(padL, padT+chartH);
+  ctx.closePath();
+  ctx.fillStyle='rgba(192,39,45,0.1)';
+  ctx.fill();
+
+  // Line
+  ctx.beginPath();
+  ctx.strokeStyle='#C0272D'; ctx.lineWidth=2.5;
+  keys.forEach((k,i) => {
+    const x = padL + i*step;
+    const y = padT + chartH*(1 - vals[i]/maxV);
+    i===0 ? ctx.moveTo(x,y) : ctx.lineTo(x,y);
+  });
+  ctx.stroke();
+
+  // Dots + labels
+  keys.forEach((k,i) => {
+    const x = padL + i*step;
+    const y = padT + chartH*(1 - vals[i]/maxV);
+    ctx.beginPath();
+    ctx.arc(x, y, 4, 0, Math.PI*2);
+    ctx.fillStyle='#C0272D'; ctx.fill();
+    ctx.strokeStyle='#fff'; ctx.lineWidth=1.5; ctx.stroke();
+    if (vals[i] > 0) {
+      ctx.fillStyle='#333'; ctx.font='bold 10px Segoe UI'; ctx.textAlign='center';
+      ctx.fillText(vals[i], x, y-8);
+    }
+    // X axis label
+    const [yy, mm] = k.split('-');
+    const lbl = MESI_IT[parseInt(mm)-1] + '\'' + yy.slice(2);
+    ctx.fillStyle='#888'; ctx.font='9px Segoe UI'; ctx.textAlign='center';
+    ctx.fillText(lbl, x, padT+chartH+14);
+  });
+}
+
+// ── BARRE OPERATORI ───────────────────────────────────────────────────
+function renderBarOperatori(data) {
+  const canvas = document.getElementById('chart-op');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.offsetWidth || 900;
+
+  const opCounts = {};
+  data.forEach(r => {
+    const op = (r['Operatore']||'').trim() || '(nessuno)';
+    opCounts[op] = (opCounts[op]||0) + 1;
+  });
+
+  const entries = Object.entries(opCounts).sort((a,b)=>b[1]-a[1]);
+  const rowH = 28, padL = 140, padR = 60, padT = 10;
+  const H = padT + entries.length * rowH + 10;
+  canvas.width = W; canvas.height = H;
+  ctx.clearRect(0, 0, W, H);
+
+  const maxV = entries[0]?.[1] || 1;
+  const barArea = W - padL - padR;
+
+  entries.forEach(([op, cnt], i) => {
+    const y = padT + i*rowH;
+    const bw = (cnt/maxV)*barArea;
+    const hue = (i*37)%360;
+    ctx.fillStyle = i===0 ? '#C0272D' : `hsl(${hue},55%,40%)`;
+    ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(padL, y+4, bw, rowH-8, 4) : ctx.rect(padL, y+4, bw, rowH-8);
+    ctx.fill();
+
+    // Operator name
+    ctx.fillStyle='#333'; ctx.font='12px Segoe UI'; ctx.textAlign='right';
+    ctx.fillText(op.length>20 ? op.slice(0,18)+'…' : op, padL-8, y+rowH/2+4);
+
+    // Count
+    ctx.fillStyle='#333'; ctx.font='bold 11px Segoe UI'; ctx.textAlign='left';
+    ctx.fillText(cnt, padL+bw+6, y+rowH/2+4);
+  });
+}
+
+
+// ── IMPORTA NOMINATIVI (TAB DEDICATO) ─────────────────────────────────
+let _impRawRows = [];
+let _impNewRows = [];
+let _impDupRows = [];
+let _impColMap  = {};
+let _impCurrentView = 'new';
+
+function impDragOver(e) {
+  e.preventDefault();
+  document.getElementById('imp-drop-zone').style.background = '#E3F2FD';
+  document.getElementById('imp-drop-outer').style.borderColor = '#0D47A1';
+}
+function impDragLeave(e) {
+  document.getElementById('imp-drop-zone').style.background = '';
+  document.getElementById('imp-drop-outer').style.borderColor = '#1565C0';
+}
+function impDrop(e) {
+  e.preventDefault();
+  impDragLeave(e);
+  const file = e.dataTransfer.files[0];
+  if (file) processImpFile(file);
+}
+function importTabFile(event) {
+  const file = event.target.files[0];
+  if (file) processImpFile(file);
+  event.target.value = '';
+}
+
+function processImpFile(file) {
+  impReset(false);
+  document.getElementById('imp-fname').textContent = file.name + ' (' + (file.size > 1024 ? (file.size/1024).toFixed(1) + ' KB' : file.size + ' B') + ')';
+  document.getElementById('imp-file-info').style.display = 'block';
+  document.getElementById('imp-processing').style.display = 'block';
+
+  const ext = file.name.split('.').pop().toLowerCase();
+  if (ext === 'csv' || ext === 'txt') {
+    const reader = new FileReader();
+    reader.onload = e => {
+      let text = e.target.result;
+      if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+      _impRawRows = parseCSVText(text);
+      document.getElementById('imp-processing').style.display = 'none';
+      impProcessRows(_impRawRows);
+    };
+    reader.readAsText(file, 'UTF-8');
+  } else if (ext === 'xlsx' || ext === 'xls') {
+    if (typeof XLSX === 'undefined') {
+      const script = document.createElement('script');
+      script.src = 'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';
+      script.onload = () => readImpXLSX(file);
+      script.onerror = () => { document.getElementById('imp-processing').style.display='none'; alert('Impossibile caricare la libreria Excel. Converti il file in CSV e riprova.'); };
+      document.head.appendChild(script);
+    } else { readImpXLSX(file); }
+  } else {
+    document.getElementById('imp-processing').style.display = 'none';
+    alert('Formato non supportato. Usa un file .csv o .xlsx');
+  }
+}
+
+function readImpXLSX(file) {
+  const reader = new FileReader();
+  reader.onload = e => {
+    try {
+      const wb = XLSX.read(e.target.result, {type:'array'});
+      const ws = wb.Sheets[wb.SheetNames[0]];
+      _impRawRows = XLSX.utils.sheet_to_json(ws, {defval:''});
+      document.getElementById('imp-processing').style.display = 'none';
+      impProcessRows(_impRawRows);
+    } catch(err) {
+      document.getElementById('imp-processing').style.display = 'none';
+      alert('Errore lettura file Excel: ' + err.message);
+    }
+  };
+  reader.readAsArrayBuffer(file);
+}
+
+function impProcessRows(rawRows) {
+  if (!rawRows.length) { alert('Il file non contiene righe di dati.'); return; }
+  const headers = Object.keys(rawRows[0]);
+  _impColMap = matchColumn(headers);
+
+  // Se Cognome o Nome non trovati => mostra mapping manuale
+  if (!_impColMap.cognome || !_impColMap.nome) {
+    const mz = document.getElementById('imp-mapping-zone');
+    const mf = document.getElementById('imp-mapping-fields');
+    const opts = headers.map(h => `<option value="${h}">${h}</option>`).join('');
+    const fields = [
+      {id:'imp-map-cognome', label:'Cognome <span style="color:var(--red)">*</span>', current: _impColMap.cognome || ''},
+      {id:'imp-map-nome',    label:'Nome <span style="color:var(--red)">*</span>',    current: _impColMap.nome || ''},
+      {id:'imp-map-cf',      label:'Codice Fiscale', current: _impColMap.cf || ''},
+      {id:'imp-map-nascita', label:'Data di nascita', current: _impColMap.nascita || ''},
+      {id:'imp-map-comune',  label:'Comune di nascita', current: _impColMap.comune || ''},
+      {id:'imp-map-indirizzo',label:'Indirizzo', current: _impColMap.indirizzo || ''},
+      {id:'imp-map-dataades',label:'Data di adesione', current: _impColMap.dataades || ''},
+      {id:'imp-map-tipologia',label:'Tipologia pratica', current: _impColMap.tipologia || ''},
+      {id:'imp-map-stato',   label:'Stato pratica', current: _impColMap.stato || ''},
+    ];
+    mf.innerHTML = fields.map(f =>
+      `<div class="form-group"><label style="font-size:.72rem;font-weight:700;color:#555;text-transform:uppercase;letter-spacing:.4px">${f.label}</label>
+       <select id="${f.id}" style="border:1.5px solid var(--mid);border-radius:6px;padding:6px 9px;font-size:.82rem;background:#fff">
+         <option value="">— non presente —</option>${opts}
+       </select></div>`
+    ).join('');
+    // Pre-select where found
+    fields.forEach(f => { if (f.current) { const el = document.getElementById(f.id); if(el) el.value = f.current; } });
+    mz.style.display = 'block';
+    return;
+  }
+  impBuildPreview();
+}
+
+function applyManualMapping() {
+  const map = { cognome:'imp-map-cognome', nome:'imp-map-nome', cf:'imp-map-cf',
+    nascita:'imp-map-nascita', comune:'imp-map-comune', indirizzo:'imp-map-indirizzo',
+    dataades:'imp-map-dataades', tipologia:'imp-map-tipologia', stato:'imp-map-stato' };
+  for (const [field, elId] of Object.entries(map)) {
+    const el = document.getElementById(elId);
+    if (el && el.value) _impColMap[field] = el.value;
+  }
+  if (!_impColMap.cognome || !_impColMap.nome) {
+    alert('Devi selezionare almeno le colonne Cognome e Nome per procedere.');
+    return;
+  }
+  document.getElementById('imp-mapping-zone').style.display = 'none';
+  impBuildPreview();
+}
+
+function impNormalizeRow(raw) {
+  const g = (field) => {
+    const col = _impColMap[field];
+    return col ? (raw[col] || '').toString().trim() : '';
+  };
+  // Normalizza Cognome e Nome: MAIUSCOLO, rimuovi spazi doppi
+  const cognome = g('cognome').toUpperCase().replace(/\s+/g,' ').trim() || '—';
+  const nome    = g('nome').toUpperCase().replace(/\s+/g,' ').trim() || '—';
+  const cleanDate = v => v.replace(/^'+/, '').trim();
+  return {
+    'Cognome':            cognome,
+    'Nome':               nome,
+    'Codice fiscale':     g('cf').toUpperCase(),
+    'Data di nascita':    cleanDate(g('nascita')),
+    'Comune di nascita':  g('comune').toUpperCase(),
+    'Indirizzo completo': g('indirizzo').toUpperCase(),
+    'Data di adesione':   cleanDate(g('dataades')),
+    'Data presentazione': new Date().toLocaleString('it-IT').replace(',',''),
+    'Tipologia pratica':  g('tipologia') || '',
+    'Stato pratica':      g('stato') || '',
+    'Operatore':          g('operatore') || '',
+  };
+}
+
+function impBuildPreview() {
+  const existingKeys = buildExistingKeys();
+  _impNewRows = []; _impDupRows = [];
+  const seenInFile = new Set();
+  for (const raw of _impRawRows) {
+    const norm = impNormalizeRow(raw);
+    const key  = makeKey(norm);
+    if (existingKeys.has(key) || seenInFile.has(key)) { _impDupRows.push(norm); }
+    else { _impNewRows.push(norm); seenInFile.add(key); }
+  }
+  // Update counter badges
+  document.getElementById('imp-cnt-new').textContent = _impNewRows.length;
+  document.getElementById('imp-cnt-dup').textContent = _impDupRows.length;
+
+  // Summary pills
+  const sb = document.getElementById('imp-summary-bar');
+  sb.innerHTML = `
+    <div class="pill"><div class="dot" style="background:#1565C0"></div>File: <strong>${_impRawRows.length}</strong> righe</div>
+    <div class="pill"><div class="dot d-app"></div>Nuovi: <strong>${_impNewRows.length}</strong></div>
+    <div class="pill"><div class="dot d-gold"></div>Duplicati saltati: <strong>${_impDupRows.length}</strong></div>
+  `;
+
+  if (_impNewRows.length === 0 && _impDupRows.length === 0) {
+    alert('Il file non contiene dati validi da importare.');
+    return;
+  }
+
+  document.getElementById('imp-btn-confirm').style.display = _impNewRows.length > 0 ? '' : 'none';
+  impShowList('new');
+  document.getElementById('imp-preview-zone').style.display = 'block';
+}
+
+function impShowList(which) {
+  _impCurrentView = which;
+  const rows = which === 'new' ? _impNewRows : _impDupRows;
+  const tbody = document.getElementById('imp-tbody');
+
+  // Style the toggle buttons
+  const btnNew = document.getElementById('imp-btn-new');
+  const btnDup = document.getElementById('imp-btn-dup');
+  if (which === 'new') {
+    btnNew.style.cssText = 'font-size:.78rem;background:var(--dred);color:#fff;border:none;border-radius:6px;padding:7px 16px;cursor:pointer;font-weight:600';
+    btnDup.style.cssText = 'font-size:.78rem;background:#FFF8E1;color:#a06a00;border:1.5px solid #C8860A;border-radius:6px;padding:7px 16px;cursor:pointer;font-weight:600';
+  } else {
+    btnDup.style.cssText = 'font-size:.78rem;background:#a06a00;color:#fff;border:none;border-radius:6px;padding:7px 16px;cursor:pointer;font-weight:600';
+    btnNew.style.cssText = 'font-size:.78rem;background:#E3F2FD;color:#1565C0;border:1.5px solid #1565C0;border-radius:6px;padding:7px 16px;cursor:pointer;font-weight:600';
+  }
+
+  if (!rows.length) {
+    tbody.innerHTML = `<tr><td colspan="9" style="text-align:center;padding:20px;color:#aaa;font-style:italic">${which==='new' ? 'Nessun nuovo nominativo trovato' : 'Nessun duplicato rilevato'}</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = rows.map((r, i) => {
+    const dupStyle = which === 'dup' ? 'background:#FFF8E1;' : (i%2 ? 'background:#f8f9fa;' : '');
+    const badgeTipo = r['Tipologia pratica'] ? `<span style="background:#E3F2FD;color:#1565C0;padding:1px 7px;border-radius:10px;font-size:.72rem;font-weight:700">${r['Tipologia pratica']}</span>` : '<span style="color:#ccc;font-size:.75rem">—</span>';
+    const badgeStato = r['Stato pratica'] ? `<span style="background:#f1f3f4;color:#555;padding:1px 7px;border-radius:10px;font-size:.72rem;font-weight:700">${r['Stato pratica']}</span>` : '<span style="color:#ccc;font-size:.75rem">—</span>';
+    const cf = r['Codice fiscale'] || '—';
+    return `<tr style="${dupStyle}">
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6;color:#aaa;font-size:.72rem">${i+1}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6"><strong>${r['Cognome']}</strong></td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6">${r['Nome']}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6;font-family:monospace;font-size:.73rem">${cf}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6">${r['Data di nascita'] || '—'}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6;max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${r['Comune di nascita']||''}">${r['Comune di nascita'] || '—'}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6">${r['Data di adesione'] || '—'}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6">${badgeTipo}</td>
+      <td style="padding:5px 10px;border-bottom:1px solid #dee2e6">${badgeStato}</td>
+    </tr>`;
+  }).join('');
+}
+
+function impConfirm() {
+  if (!_impNewRows.length) return;
+  const defTipo  = document.getElementById('imp-def-tipo').value;
+  const defStato = document.getElementById('imp-def-stato').value;
+  const toAdd = _impNewRows.map(r => ({
+    ...r,
+    'Tipologia pratica': r['Tipologia pratica'] || defTipo,
+    'Stato pratica':     r['Stato pratica']     || defStato,
+  }));
+  ALL_DATA = ALL_DATA.concat(toAdd);
+  filtered = [...ALL_DATA];
+  renderTable(); renderStats(); saveData(); renderManageStats();
+  const n = toAdd.length;
+  impReset(false);
+  // Mostra messaggio successo
+  const zone = document.getElementById('imp-preview-zone');
+  zone.style.display = 'block';
+  zone.innerHTML = `<div style="background:#E8F5E9;border:2px solid #1A5C38;border-radius:10px;padding:24px;text-align:center">
+    <div style="font-size:2.5rem;margin-bottom:8px">&#x2705;</div>
+    <div style="font-weight:700;color:#1A5C38;font-size:1.05rem;margin-bottom:6px">Importazione completata con successo!</div>
+    <div style="color:#555;font-size:.88rem">Sono stati aggiunti <strong>${n} nuovi record</strong> al database.</div>
+    <button class="btn btn-success" style="margin-top:14px" onclick="impReset()">&#x1F4E5; Importa un altro file</button>
+    <button class="btn" style="margin-top:14px;margin-left:8px;background:#1565C0;color:#fff" onclick="switchTabDirect(&apos;search&apos;)">&#x1F50D; Vai alla Ricerca</button>
+  </div>`;
+}
+
+function switchTabDirect(tab) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-'+tab).classList.add('active');
+  const tabs = document.querySelectorAll('.tab');
+  tabs.forEach(t => { if (t.textContent.includes('Ricerca')) t.classList.add('active'); });
+  if (tab === 'stats') renderAllCharts();
+}
+
+function impReset(clearFile=true) {
+  _impRawRows = []; _impNewRows = []; _impDupRows = []; _impColMap = {};
+  document.getElementById('imp-mapping-zone').style.display = 'none';
+  document.getElementById('imp-preview-zone').style.display = 'none';
+  document.getElementById('imp-processing').style.display = 'none';
+  if (clearFile) {
+    document.getElementById('imp-file-info').style.display = 'none';
+    document.getElementById('imp-fname').textContent = '';
+    document.getElementById('imp-file-input').value = '';
+    document.getElementById('imp-drop-zone').style.background = '';
+    document.getElementById('imp-drop-outer').style.borderColor = '#1565C0';
+  }
+}
+
+function downloadTemplate() {
+  const csv = 'Cognome;Nome;Codice fiscale;Data di nascita;Comune di nascita;Indirizzo completo;Data di adesione;Tipologia pratica;Stato pratica\nROSSI;MARIO;RSSMRA80A01H501Z;01-01-1980;Roma;Via Roma 1 AO;01-04-2026;Nuova Delega;Da Caricare\n';
+  const a = document.createElement('a');
+  a.href = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csv);
+  a.download = 'modello_importazione_FILCA.csv';
+  a.click();
+}
+
+
+filtered = [...ALL_DATA];
+renderTable();
+renderStats();
+updateHeaderSubtitle();
+
+// ═══════════════════════════════════════════════════════
+// STAMPA / PDF
+// ═══════════════════════════════════════════════════════
+function openPrintView() {
+  // Use currently filtered data (all pages, not just current page)
+  const data = filtered;
+  const now = new Date();
+  const dateStr = now.toLocaleDateString('it-IT',{day:'2-digit',month:'2-digit',year:'numeric'});
+  const timeStr = now.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+
+  // Count stati
+  const tot  = data.length;
+  const app  = data.filter(r=>r['Stato pratica']==='Approvata').length;
+  const sos  = data.filter(r=>r['Stato pratica']==='Sospesa').length;
+  const rif  = data.filter(r=>r['Stato pratica']==='Rifiutata').length;
+  const dc   = data.filter(r=>r['Stato pratica']==='Da Caricare').length;
+  const att  = data.filter(r=>r['Stato pratica']==='In Attesa').length;
+  const nd   = data.filter(r=>r['Tipologia pratica']==='Nuova Delega').length;
+  const vari = data.filter(r=>r['Tipologia pratica']==='Variazione').length;
+
+  // Active filter description
+  const fNome  = (document.getElementById('f-nome')||{}).value||'';
+  const fTipo  = (document.getElementById('f-tipo')||{}).value||'';
+  const fStato = (document.getElementById('f-stato')||{}).value||'';
+  const fDa    = (document.getElementById('f-da')||{}).value||'';
+  const fA     = (document.getElementById('f-a')||{}).value||'';
+  const fCf    = (document.getElementById('f-cf')||{}).value||'';
+  const fOp    = (document.getElementById('f-op')||{}).value||'';
+  let filters = [];
+  if(fNome)  filters.push('Nome/Cognome: "'+fNome+'"');
+  if(fTipo)  filters.push('Tipologia: '+fTipo);
+  if(fStato) filters.push('Stato: '+fStato);
+  if(fDa)    filters.push('Dal: '+fDa);
+  if(fA)     filters.push('Al: '+fA);
+  if(fCf)    filters.push('CF: '+fCf);
+  if(fOp)    filters.push('Operatore: '+fOp);
+  const filterInfo = filters.length>0
+    ? 'Filtri attivi: ' + filters.join(' · ')
+    : 'Nessun filtro attivo — tutti i record';
+
+  function stato2class(s){
+    if(s==='Approvata')  return 'pt-app';
+    if(s==='Sospesa')    return 'pt-sos';
+    if(s==='Rifiutata')  return 'pt-rif';
+    if(s==='Da Caricare')return 'pt-nd';
+    return 'pt-var';
+  }
+  function tipo2class(t){
+    return t==='Nuova Delega' ? 'pt-nd' : 'pt-var';
+  }
+
+  const rows = data.map((r,i) => {
+    const nome = `${r['Cognome']||''} ${r['Nome']||''}`.trim();
+    const cf   = r['Codice fiscale']||'—';
+    const nasc = r['Data di nascita']||'—';
+    const luogo= r['Comune di nascita']||'—';
+    const ind  = r['Indirizzo completo']||'—';
+    const ades = r['Data di adesione']||'—';
+    const pres = (r['Data presentazione']||'—').split(' ')[0];
+    const tipo = r['Tipologia pratica']||'—';
+    const stato= r['Stato pratica']||'—';
+    const op   = r['Operatore']||'—';
+    const all  = (r['Allegati']&&r['Allegati'].length>0) ? '📎 '+r['Allegati'].length : '';
+    return `<tr>
+      <td style="text-align:center;color:#888;">${i+1}</td>
+      <td><strong>${nome}</strong></td>
+      <td style="font-family:monospace;font-size:7pt;">${cf}</td>
+      <td>${nasc}</td>
+      <td>${luogo}</td>
+      <td style="max-width:110px;overflow:hidden;">${ind}</td>
+      <td>${ades}</td>
+      <td>${pres}</td>
+      <td><span class="pt-badge ${tipo2class(tipo)}">${tipo}</span></td>
+      <td><span class="pt-badge ${stato2class(stato)}">${stato}</span></td>
+      <td style="color:#888;font-size:7pt;">${op}</td>
+      <td style="text-align:center;">${all}</td>
+    </tr>`;
+  }).join('');
+
+  const html = `
+    <div class="print-header">
+      <div class="print-logo">🏗</div>
+      <div>
+        <div class="print-title">FILCA CISL VALLE D'AOSTA — Elenco Pratiche</div>
+        <div class="print-sub">Documento riservato — Solo uso interno</div>
+      </div>
+      <div class="print-meta">
+        Stampato il ${dateStr} alle ${timeStr}<br>
+        Totale record: <strong>${tot}</strong>
+      </div>
+    </div>
+    <div class="print-summary">
+      <span class="ps-pill ps-all">Totale: ${tot}</span>
+      <span class="ps-pill ps-app">✅ Approvate: ${app}</span>
+      <span class="ps-pill ps-sos">⏸ Sospese: ${sos}</span>
+      <span class="ps-pill ps-rif">❌ Rifiutate: ${rif}</span>
+      ${dc>0?`<span class="ps-pill ps-nd">📤 Da Caricare: ${dc}</span>`:''}
+      ${att>0?`<span class="ps-pill ps-var">⏳ In Attesa: ${att}</span>`:''}
+      <span class="ps-pill ps-nd">🆕 Nuove Deleghe: ${nd}</span>
+      <span class="ps-pill ps-var">🔄 Variazioni: ${vari}</span>
+    </div>
+    <div class="print-filter-info">${filterInfo}</div>
+    <table class="print-table">
+      <thead>
+        <tr>
+          <th style="width:28px">#</th>
+          <th>Cognome e Nome</th>
+          <th>Codice Fiscale</th>
+          <th>Data Nascita</th>
+          <th>Luogo</th>
+          <th>Indirizzo</th>
+          <th>Data Adesione</th>
+          <th>Presentazione</th>
+          <th>Tipologia</th>
+          <th>Stato</th>
+          <th>Operatore</th>
+          <th style="width:30px">All.</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="print-footer">
+      FILCA CISL Valle d'Aosta — Rue Croix Noire 73, 11020 Saint-Christophe (AO) —
+      Documento generato il ${dateStr} alle ${timeStr} — Pagina <span class="page-num"></span>
+    </div>
+  `;
+
+  document.getElementById('print-area').innerHTML = html;
+  window.print();
+}
+
+</script>
+
+
+<div id="print-area"></div>
+
+</body></html>
